@@ -37,7 +37,6 @@ const Header = () => {
         if(stageCanvasRef.current){
             let height = stageCanvasRef.current.offsetHeight;
             let width  = stageCanvasRef.current.offsetWidth;
-            console.log('====================================');
             console.log(width);
         }
 
