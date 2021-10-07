@@ -1,0 +1,113 @@
+.header__left {
+    display: inline-flex;
+    background-color: #0f5d8c;
+    /* margin-right: 2rem; */
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 100%;
+    z-index: 0;
+    
+    /* clip-path: polygon(0 0, 100% 0, 93% 100%, 0% 100%); */
+}
+
+.header__right {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: space-evenly;
+    align-items: baseline;
+    width: 75%;
+    height: 100%;
+    background-color: #169d9e;
+    /* clip-path: polygon(3% 0, 100% 0%, 100% 100%, 0% 100%);     */
+    transition: all 1s;
+}
+
+.header__left--botton {
+    display: none;
+}
+/* .header__right > div {
+    background-color: khaki;
+    margin-top: 4rem;
+} */
+
+.header__center {
+    position:absolute ;
+    width: 3%;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 44%;
+    text-align: center;
+    height: 100%;
+    background-color: white;
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+}
+
+.header__responsive {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    columns: 3;
+    align-items: center; 
+    
+}
+.items {
+    margin: 6px 0 0 6px;
+}
+
+.mensaje {
+    clip-path: polygon(0 0, 90% 0, 75% 100%, 0% 100%);
+}
+
+:hover .items {
+    border: none;
+}
+
+@media (max-width: 1260px) {
+    .header__center {
+        left: 0;
+        right: 43.86%;   
+    }    
+}
+@media (max-width: 4096) {
+    .header__responsive {
+        display: none;
+    }
+}
+@media(max-width: 1000px) {
+    .header {
+        flex-direction: column;
+    }
+    .header__right, .header__center {
+        display: none;        
+    }
+    .header__left {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .header__left--botton {
+        display: block;
+        color: white;
+    }
+
+    .searchInput {
+        margin-bottom: 1rem;
+    }
+
+    .items__options {
+        position: relative;
+        align-items: center;
+        text-align: center;
+    }
+}
+/* .header__right:hover {
+    width: 100%;
+    
+    clip-path: initial;
+    transition: all 1s;
+} */
