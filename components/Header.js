@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState, useRef  } from 'react';
 import Doctores from './Options/Doctores';
 import Nosotros from './Options/Nosotros';
 import Pacientes from './Options/Pacientes';
@@ -15,19 +15,39 @@ import Link from 'next/link';
 const Header = () => {
 
     const [ mostrar, setMostrar ] = useState(false);
+    const [ width, setWidth ] = useState(0);
+    const [ condicional, setCondicional ] = useState(true);
 
     const mostrarMenu = () => {
         if (!mostrar){
             setMostrar(true)
-            console.log();
             return
         }
         setMostrar(false)
     }
 
+    const stageCanvasRef = useRef(null);
+
+    // useEffect will run on stageCanvasRef value assignment
+    useEffect( () => {
+    window.addEventListener(setCondicional(!condicional));
+
+        // The 'current' property contains info of the reference:
+        // align, title, ... , width, height, etc.
+        if(stageCanvasRef.current){
+            let height = stageCanvasRef.current.offsetHeight;
+            let width  = stageCanvasRef.current.offsetWidth;
+            console.log('====================================');
+            console.log(width);
+            console.log('====================================');
+        }
+
+    }, [stageCanvasRef, condicional]);
+
+
     return (
-        <header className="font-body">
-            <div className="header flex items-center h-32 bg-green-200" role="navigation">
+        <header className="font-body" >
+            <div className="header flex items-center h-32 bg-green-200" role="navigation" ref = {stageCanvasRef}>
                 
                 <div className="header__left">
                     <div className="">

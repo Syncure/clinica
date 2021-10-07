@@ -5,9 +5,9 @@ import AfterMainServicesData from './AfterMainServicesData';
 
 const AfterMainServices = () => {
     return (
-        <div className="mt-20">
+        <div className="mt-20 w-full">
             <h1 className=" text-center text-2xl text-white py-5 bg-blueCustom bg-opacity-75 font-body uppercase font-bold">El centro de implantología y periodoncia</h1>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 w-full mt-20 h-auto">
+            <div className="flex lg:justify-around flex-col lg:flex-row py-12 w-screen  h-auto">
                 {
                     
                     AfterMainServicesData.map(item => ( 

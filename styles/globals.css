@@ -12,6 +12,7 @@ body {
   font-family: 'Poppins', sans-serif;
 }
 
+/*
 a {
   color: inherit;
   text-decoration: none;
@@ -41,26 +42,26 @@ main {
 	overflow: hidden;
 	transition: .3s ease all;
 	z-index: 10;
-	/* max-height: 500px; */
+	max-height: 500px;
 	position: relative;
 	
 }
 
-.image {
+/* .image {
   width: 100%;
   vertical-align: top;
-}
+} */
 	
-.controles {
+/* .controles {
   position: absolute;
 	top: 0;
 	z-index: 20;
 	width: 100%;
 	height: 100%;
 	pointer-events: none;
-}
+} */
 
-.boton {
+/* .boton {
   pointer-events: all;
 	background: none;
 	border: none;
@@ -71,15 +72,15 @@ main {
 	text-align: center;
 	position: absolute;
 	transition: .3s ease all;
-	/* &:hover {
+	&:hover {
 		background: rgba(0,0,0,.2);
 		path {
 			fill: #fff;
 		}
-	} */
+	} 
 
-}
-
+} */
+/* 
 .textoSlide {
 	width: 100%;
 	padding: 10px 60px;
@@ -90,7 +91,7 @@ main {
 		position: relative;
 		background: #000;
 	}
-}
+} */
 
 
 

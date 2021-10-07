@@ -17,7 +17,7 @@ const AfterMainServicesItems = ({item}) => {
 
 
     return (
-        <div className="relative max-w-lg">
+        <div className="relative max-w-lg mx-auto">
             <div className="flex w-full justify-center">
                 <div className="inline-flex h-full">
                     <Image className="object-cover" width="600" height="400" src={image}/>

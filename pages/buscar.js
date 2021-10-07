@@ -40,29 +40,32 @@ const Buscar = () => {
     
     return (
         <Layout>
-            { resultados.length !== 0 
-            ?
-                resultados.map(resultado => (
-                    <Resultados 
-                        key={resultado.id}
-                        pagina={resultado}
-                    />
-                ))
-            : 
-                (
-                    <Contenedor>
-                        <div className="mt-20 mb-64">
-                            <Titulo 
-                                titulo="Lo sentimos, no se encontraron enlaces con su término de búsqueda"
-                            />
+            <div className="z-50">
+                { resultados.length !== 0 
+                ?
+                    resultados.map(resultado => (
+                        <Resultados 
+                            key={resultado.id}
+                            pagina={resultado}
+                        />
+                    ))
+                : 
+                    (
+                        <Contenedor>
+                            <div className="mt-20 mb-64 z-50">
+                                <Titulo 
+                                    titulo="Lo sentimos, no se encontraron enlaces con su término de búsqueda"
+                                />
 
-                            <Subtitulo2 
-                                text="Le invitamos a ingresar otro término o navegar en nuestras opciones"
-                            />
-                        </div>
-                    </Contenedor>
-                )
-            }
+                                <Subtitulo2 
+                                    text="Le invitamos a ingresar otro término o navegar en nuestras opciones"
+                                />
+                            </div>
+                        </Contenedor>
+                    )
+                }
+            </div>
+            
         </Layout>
     )
 }

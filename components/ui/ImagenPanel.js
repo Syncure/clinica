@@ -5,17 +5,14 @@ import Image from 'next/image';
 const ImagenPanel = ({image}) => {
     
     return (
-        <>
-        <div className="w-screen">
+        <div className="imagen">
             <Image
                 className="object-cover object-center"
                 src={image}
-                height={750}
+                sizes="100vw"
                 alt="Picture of the author"
-                
             />
         </div>
-        </>
     )
 }
 
