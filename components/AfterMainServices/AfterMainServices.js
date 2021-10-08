@@ -1,6 +1,6 @@
 import React from 'react';
 import AfterMainServicesItems from './AfterMainServicesItems';
-import AfterMainServicesData from './AfterMainServicesData';
+import AfterMainServicesData from '../../db/AfterMainServicesData';
 
 
 const AfterMainServices = () => {

@@ -15,7 +15,7 @@ const CarouselImages = () => {
 		<div className="min-w-full overflow-hidden font-body	">
 
 			<SlideImage controles={true} autoplay={true} velocidad="800" intervalo="9000">
-				<div className="relative min-h-full min-w-full overflow-hidden transition duration-75 ease-in z-0 pointer-events-auto ">
+				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-0 pointer-events-auto ">
 					
 					<div className="w-screen">
 						<Image
@@ -30,9 +30,9 @@ const CarouselImages = () => {
 							image={primero}
 						/> */}
 
-						<div className="absolute text-white text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
-								<div className="pt-32 w-auto">
+								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
 										Calidad de servicio orientado a
 									</p>
@@ -48,7 +48,7 @@ const CarouselImages = () => {
 					
 						
 				</div>
-				<div className="relative min-h-full min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
+				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
 					
 					<div className="w-screen">
 						<Image
@@ -62,9 +62,9 @@ const CarouselImages = () => {
 						{/* <ImagenPanel 
 							image={segundo}
 						/> */}
-						<div className="absolute text-white text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
-								<div className="pt-32 w-auto">
+								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
 										Obtiene una segunda
 									</p>
@@ -79,7 +79,7 @@ const CarouselImages = () => {
 					
 						
 				</div>
-				<div className="relative min-h-full min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
+				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
 					
 					<div className="w-screen">
 						<Image
@@ -93,9 +93,9 @@ const CarouselImages = () => {
 						{/* <ImagenPanel 
 							image={tercero}
 						/> */}
-						<div className="absolute text-white text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
-								<div className="pt-32 w-auto">
+								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
 										Profesionales
 									</p>
@@ -110,7 +110,7 @@ const CarouselImages = () => {
 					
 						
 				</div>
-				<div className="relative min-h-full min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
+				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
 					
 					<div className="w-screen">
 						<Image
@@ -124,9 +124,9 @@ const CarouselImages = () => {
 						{/* <ImagenPanel 
 							image={cuarto}
 						/> */}
-						<div className="absolute text-white text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50   ">
-								<div className="pt-32 w-auto">
+								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
 										Su hospitalidad 
 									</p>
