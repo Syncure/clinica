@@ -97,8 +97,8 @@ const SlideImage = ({
 	}, [autoplay]);
 
 	return (
-		<div className="relative max-h-110">
-			<div className="flex flex-nowrap min-w-full min-h-screen" ref={slideshow}>
+		<div className="relative max-h-110 w-screen">
+			<div className="flex flex-nowrap" ref={slideshow}>
 				{children}
 			</div>
 			{controles && <div className="absolute top-0 w-full h-full pointer-events-none">

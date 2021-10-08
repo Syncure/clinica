@@ -11,7 +11,7 @@ module.exports = {
         },
         greenCustom: {
           light: '#00f6eb',
-          DEFAULT: '#00A19A',
+          DEFAULT: '#169d9e',
           dark: '#004c49',
         },
         grayCustom: {

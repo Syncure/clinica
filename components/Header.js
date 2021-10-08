@@ -30,7 +30,7 @@ const Header = () => {
 
     // useEffect will run on stageCanvasRef value assignment
     useEffect( () => {
-    window.addEventListener(setCondicional(!condicional));
+    // window.addEventListener(setCondicional(!condicional));
 
         // The 'current' property contains info of the reference:
         // align, title, ... , width, height, etc.
@@ -45,7 +45,7 @@ const Header = () => {
 
     return (
         <header className="font-body" >
-            <div className="header flex items-center h-32 bg-green-200" role="navigation" ref = {stageCanvasRef}>
+            <div className="header flex items-center h-32 bg-greenCustom" role="navigation" ref = {stageCanvasRef}>
                 
                 <div className="header__left">
                     <div className="">
@@ -69,11 +69,17 @@ const Header = () => {
 
                 </div>
 
-                <div className="header__center overflow-hidden">
-
+                <div className="header__center">
+                    <div className="header__center--left">
+                         
+                    </div> 
+                    <div className="header__center--right">
+                         
+                    </div> 
                 </div>
                 
                 <div className="header__right">
+                
                     <Pacientes />
                     <Doctores /> 
                     <Nosotros />  
