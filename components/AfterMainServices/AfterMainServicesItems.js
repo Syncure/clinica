@@ -20,7 +20,7 @@ const AfterMainServicesItems = ({item}) => {
         <div className="relative max-w-lg mx-auto">
             <div className="flex w-full justify-center">
                 <div className="inline-flex h-full">
-                    <Image className="object-cover" width="600" height="400" src={image}/>
+                    <Image className="object-cover" width="600" height="400" src={image} alt="photo sa"/>
                 </div>
             </div>
             <div className="absolute w-full top-0 bottom-0 right-0 left-0">

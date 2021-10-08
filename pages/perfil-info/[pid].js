@@ -34,7 +34,7 @@ const Services = () => {
         } else {
             setError(true)
         } 
-        
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     if (Object.keys(resultados).length === 0 && !error) return "Cargando...";

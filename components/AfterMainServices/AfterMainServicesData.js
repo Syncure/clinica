@@ -1,9 +1,10 @@
+import { data } from 'autoprefixer';
 import nosotros from '../../images/mainServices/nosotros.jpg';
 import odonto from '../../images/mainServices/odonto.jpg';
 import paciente from '../../images/mainServices/paciente.jpg';
 
 
-export default [
+const Data = [
     {   
         id : 1,
         image : paciente,
@@ -29,3 +30,5 @@ export default [
         style: 'bg-blueCustom bg-opacity-40',
     }
 ]
+
+export default Data;

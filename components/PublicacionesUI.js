@@ -22,6 +22,7 @@ const PublicacionesUI = ({data}) => {
                     <Image 
                         src={imagen}
                         className="object-cover"
+                        alt="photo"
                     />
                 </div>
                 

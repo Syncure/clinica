@@ -3,7 +3,7 @@ import unicos from '../../images/features/odonto.jpg';
 import porti from '../../images/features/paciente.jpg';
 
 
-export default [
+const Data = [
     {   
         id : 1,
         image : porti,
@@ -29,3 +29,5 @@ export default [
         style: 'text-gray-500 border-gray-500',
     }
 ]
+
+export default Data;

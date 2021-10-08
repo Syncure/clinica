@@ -93,7 +93,7 @@ const SlideImage = ({
 			// 		siguiente();
 			// 	}, intervalo);
 			// });
-		
+		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [autoplay]);
 
 	return (

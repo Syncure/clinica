@@ -46,7 +46,8 @@ const Publicaciones = () => {
         // console.log("Limite",limite);
         // console.log("Pagina actual: ", paginaActual);
         // console.log('items: ', items);
-        
+
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [paginaActual]);
 
     // const navegacion = () => {
@@ -112,6 +113,7 @@ const Publicaciones = () => {
             
             <Image
                 src={logo}
+                alt="photo"
             />  
             <div className="mt-14 items-center">
                 <svg xmlns="http://www.w3.org/2000/svg" className="animate-spin h-12 w-12 mx-28" fill="none" viewBox="0 0 24 24" stroke="currentColor">
