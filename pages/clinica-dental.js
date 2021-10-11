@@ -14,6 +14,7 @@ const Clinica = () => {
         <Layout>
             <ImagenPanel 
                 image={clinica}
+                alt="Odontotrends clínica dental, clinica dental"
             />
             <Contenedor>
                 <Titulo 

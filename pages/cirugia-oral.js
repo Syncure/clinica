@@ -14,6 +14,7 @@ const Cirugia = () => {
         <Layout>
             <ImagenPanel 
                 image={cirugia}
+                alt="Odontotrends cirugía oral"
             />
 
             <Contenedor>

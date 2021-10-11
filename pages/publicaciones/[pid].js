@@ -46,6 +46,7 @@ const DetallesPublicacion = () => {
         <Layout>
             <ImagenPanel
                 image={imagen}
+                alt="Odontotrends publicaciones"
             />
             <Contenedor>
                 <Titulo 

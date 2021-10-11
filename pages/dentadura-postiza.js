@@ -14,6 +14,7 @@ const Postiza = () => {
         <Layout>
             <ImagenPanel 
                 image={dentadura}
+                alt="Odontotrends dentadura postiza"
             />
 
             <Contenedor>

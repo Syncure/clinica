@@ -14,6 +14,7 @@ const Periodoncia = () => {
         <Layout>
             <ImagenPanel 
                 image={periodoncia}
+                alt="Odontotrends periodoncia"
             />
             <Contenedor>
                 <Titulo 

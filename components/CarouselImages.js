@@ -23,7 +23,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={tercero}
 							sizes="100vw"
-							alt="Picture of the author"
+							alt="Calidad de servicio orientado a la hospitalidad del cliente"
 						/>
 						
 						{/* <ImagenPanel 
@@ -56,7 +56,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={segundo}
 							sizes="100vw"
-							alt="Picture of the author"
+							alt="Obtiene una segunda opinión si no está seguro"
 						/>
 						
 						{/* <ImagenPanel 
@@ -87,7 +87,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={tercero}
 							sizes="100vw"
-							alt="Picture of the author"
+							alt="Profesionales experimentados"
 						/>
 						
 						{/* <ImagenPanel 
@@ -118,7 +118,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={cuarto}
 							sizes="100vw"
-							alt="Picture of the author"
+							alt="Su hospitalidad tambien es importante"
 						/>
 						
 						{/* <ImagenPanel 

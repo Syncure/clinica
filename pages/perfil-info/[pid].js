@@ -51,6 +51,7 @@ const Services = () => {
         <Layout>
             <ImagenPanel
                 image={imagen}
+                alt="Odontotrends información del perfil"
             />
             <Contenedor>
                 <Titulo 

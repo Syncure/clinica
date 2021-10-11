@@ -14,6 +14,7 @@ const Implantologia = () => {
         <Layout>
             <ImagenPanel 
                 image={implantologia}
+                alt="Odontotrends implantología"
             />
 
            

@@ -22,7 +22,10 @@ import imagen7 from '../images/UI/ambiente7.jpg';
 const Impresiones = () => {
   return (
     <Layout>
-      <ImagenPanel image={fondo} />
+      <ImagenPanel 
+        image={fondo}
+        alt="Odontotrends impresiones"  
+      />
 
       <Contenedor>
         <Titulo titulo="Impresiones" />

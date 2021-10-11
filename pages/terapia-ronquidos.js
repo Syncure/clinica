@@ -14,6 +14,7 @@ const Terapia = () => {
         <Layout>
             <ImagenPanel
                 image={ronquidos}
+                alt="Odontotrends terapia de ronquidos"
             />    
 
             <Contenedor>

@@ -15,6 +15,7 @@ const Cooperacion = () => {
         <Layout>
             <ImagenPanel
                 image={cooperacion}
+                alt="Odontotrends cooperación-implantología"
             />
             <Contenedor>
                 <Titulo 
