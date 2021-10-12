@@ -55,7 +55,7 @@ const Header = () => {
                             <a
                                 className="flex flex-col "
                             >
-                                <Image src={logo} alt="Logo de la clínica" width="200" height="200" className="object-contain"/>
+                                <Image src={logo} alt="Logo Odontotrends" width="200" height="200" className="object-contain"/>
                                 
                                 {/* <p className="text-center text-lg font-body font-bold text-white mt-0 px-0  uppercase">Odontotrends</p> */}
                             </a>
