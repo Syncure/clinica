@@ -1,6 +1,7 @@
 import React from 'react'
 import Image from 'next/image';
 import { useRouter } from 'next/router';
+import ImagenPanel from '../ui/ImagenPanel';
 
 const AfterMainServicesItems = ({item}) => {
     
@@ -19,8 +20,13 @@ const AfterMainServicesItems = ({item}) => {
     return (
         <div className="relative max-w-lg mx-auto">
             <div className="flex w-full justify-center">
+                
                 <div className="inline-flex h-full">
-                    <Image className="object-cover" width="600" height="400" src={image} alt="Odontotrends items"/>
+                {/* <ImagenPanel 
+                   image={image}
+                   alt="Odontotrends items"
+                /> */}
+                   <Image className="object-cover" width="600" height="400" src={image} alt="Odontotrends items"/>
                 </div>
             </div>
             <div className="absolute w-full top-0 bottom-0 right-0 left-0">
