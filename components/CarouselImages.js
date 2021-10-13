@@ -26,9 +26,7 @@ const CarouselImages = () => {
 							alt="Calidad de servicio orientado a la hospitalidad del cliente"
 						/>
 						
-						{/* <ImagenPanel 
-							image={primero}
-						/> */}
+						
 
 						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
@@ -43,7 +41,6 @@ const CarouselImages = () => {
 							</div>
 						</div>
 
-						{/* <Image className="object-cover object-top" src={img1} alt=""/> */}
 					</div>
 					
 						
@@ -59,9 +56,7 @@ const CarouselImages = () => {
 							alt="Obtiene una segunda opinión si no está seguro"
 						/>
 						
-						{/* <ImagenPanel 
-							image={segundo}
-						/> */}
+						
 						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
@@ -74,7 +69,6 @@ const CarouselImages = () => {
 								</div>
 							</div>
 						</div>
-						{/* <Image className="object-cover object-top" src={img2} alt=""/> */}
 					</div>
 					
 						
@@ -90,9 +84,7 @@ const CarouselImages = () => {
 							alt="Profesionales experimentados"
 						/>
 						
-						{/* <ImagenPanel 
-							image={tercero}
-						/> */}
+						
 						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
@@ -105,7 +97,6 @@ const CarouselImages = () => {
 								</div>
 							</div>
 						</div>
-						{/* <Image className="object-cover object-top" src={img3} alt=""/> */}
 					</div>
 					
 						
@@ -121,9 +112,6 @@ const CarouselImages = () => {
 							alt="Su hospitalidad tambien es importante"
 						/>
 						
-						{/* <ImagenPanel 
-							image={cuarto}
-						/> */}
 						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50   ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
@@ -136,7 +124,6 @@ const CarouselImages = () => {
 								</div>
 							</div>
 						</div>
-						{/* <Image className="object-cover object-top" src={img4} alt=""/> */}
 					</div>
 					
 						

@@ -32,14 +32,6 @@ module.exports = {
         '110': '35rem',
         'full': '100%',
        },
-      backgroundImage: theme => ({
-        'search': "url('/search.svg')",
-        'primer-fondo': "url('/primero.jpg')",
-        'segundo-fondo': "url('/segundo.jpg')",
-        'tercer-fondo': "url('/tercero.jpg')",
-        'cuarto-fondo': "url('/cuarto.jpg')",
-        'logo': "url('/logo.svg')",
-      }),
       fontFamily: {
         body: ['Helvetica']
       }

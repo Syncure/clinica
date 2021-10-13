@@ -28,12 +28,8 @@ const Header = () => {
 
     const stageCanvasRef = useRef(null);
 
-    // useEffect will run on stageCanvasRef value assignment
     useEffect( () => {
-    // window.addEventListener(setCondicional(!condicional));
-
-        // The 'current' property contains info of the reference:
-        // align, title, ... , width, height, etc.
+   
         if(stageCanvasRef.current){
             let height = stageCanvasRef.current.offsetHeight;
             let width  = stageCanvasRef.current.offsetWidth;
@@ -57,15 +53,15 @@ const Header = () => {
                             >
                                 <Image src={logo} alt="Logo Odontotrends" width="200" height="200" className="object-contain"/>
                                 
-                                {/* <p className="text-center text-lg font-body font-bold text-white mt-0 px-0  uppercase">Odontotrends</p> */}
+                               
                             </a>
                         </Link>
                     </div>
-                    <div onClick={() => mostrarMenu()} className="header__left--botton cursor-pointer transition duration-300 ease-in-out hover:shadow-xl hover:bg-blueCustom-dark hover:bg-opacity-50 rounded-lg">
+                    <button onClick={() => mostrarMenu()} className="header__left--botton cursor-pointer transition duration-300 ease-in-out hover:shadow-xl hover:bg-blueCustom-dark hover:bg-opacity-50 rounded-lg">
                         <svg xmlns="http://www.w3.org/2000/svg" className="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
                         </svg>
-                    </div>
+                    </button>
 
                 </div>
 

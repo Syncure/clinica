@@ -80,19 +80,7 @@ const SlideImage = ({
 				siguiente();
 			}, intervalo);	
 		}, 2000);
-			
-	
-			// // Eliminamos los intervalos
-			// slideshow.current.addEventListener('mouseenter', () => {
-			// 	clearInterval(intervalo.current);
-			// });
-	
-			// Volvemos a poner el intervalo cuando saquen el cursor del slideshow
-			// slideshow.current.addEventListener('mouseleave', () => {
-			// 	intervaloSlideshow.current = setInterval(() => {
-			// 		siguiente();
-			// 	}, intervalo);
-			// });
+		
 		// eslint-disable-next-line react-hooks/exhaustive-deps
 	}, [autoplay]);
 

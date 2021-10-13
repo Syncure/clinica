@@ -20,13 +20,13 @@ const AfterMainServicesItems = ({item}) => {
         <div className="relative max-w-lg mx-auto">
             <div className="flex w-full justify-center">
                 <div className="inline-flex h-full">
-                    <Image className="object-cover" width="600" height="400" src={image} alt="photo sa"/>
+                    <Image className="object-cover" width="600" height="400" src={image} alt="Odontotrends items"/>
                 </div>
             </div>
             <div className="absolute w-full top-0 bottom-0 right-0 left-0">
                 <div className={`flex justify-around items-center h-full  ${style} text-center`}>
                     
-                        <p onClick={() => enviarInfo()} className={`flex text-center items-center cursor-pointer font-body text-white text-lg font-semibold transition delay-150 duration-300 ease-in-out hover:${style}`}>{label}</p>
+                        <button onClick={() => enviarInfo()} className={`flex text-center items-center cursor-pointer font-body text-white text-lg font-semibold transition delay-150 duration-300 ease-in-out hover:${style}`}>{label}</button>
                         
                         {/*<span className="cursor-pointer" >
                             <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 border-2 rounded-xl border-white text-white  hover:border-gray-200 hover:text-gray-200" viewBox="0 0 20 20" fill="currentColor">

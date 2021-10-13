@@ -72,41 +72,8 @@ const MainServices = () => {
         mostrarMensaje(1)
     }, []);
 
-    
-
-    // const active = () => {
-    //     if(!borderB) {
-    //         setborderB(true);
-    //     }
-    // }
-        
-      
-    
-    
     return (
         <>
-        {/* <div className="bg-white bg-gradient-to-b from-blue-400 via-green-400 to-white pt-14 pb-3 ">
-            <h1 className="uppercase text-center text-white text-3xl font-body">Calidad de servicio orientado a la hospitalidad del cliente</h1>
-            <div className="w-full flex justify-center font-body mb-14">
-                <div className=" border-b-2 w-10/12 my-4">
-                    <h1 className="text-2xl text-center text-blue-600 uppercase mb-3">Nuestra filosofía</h1>
-                    <div className="flex justify-around">
-                        <p className="text-4xl my-5">おもてなし </p>
-                        <p className="text-4xl my-5">omotenashi</p>
-                    </div>
-                    <div className="flex justify-center">
-                    <Link href="/filosofia">
-                        <a className="border-white text-white border-t border-b rounded-md text-center px-4 py-1 my-3 mb-24 text-lg hover:bg-green-600 hover:bg-opacity-5 hover:border-opacity-0 hover:shadow-2xl transition ease-in-out duration-1000 delay-150 ">Saber más</a>
-                    </Link>
-                    </div>
-                
-                    
-                </div>
-                
-            </div>
-        </div> */}
-        
-        {/* md:flex sm:flex-none justify-evenly items-center text-center mt-20 */}
         
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 items-center text-center mt-20" >
             {
