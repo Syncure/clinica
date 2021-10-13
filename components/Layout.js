@@ -17,9 +17,9 @@ const Layout = ({children}) => {
             </Head>
             
                     <Header />
-                    <motion.div exit={{opacity: 0 }}  className="block">      
+                    <div exit={{opacity: 0 }}  className="block">      
                        {children}   
-                    </motion.div>
+                    </div>
                     <Footer />
                   
                         

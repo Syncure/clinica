@@ -29,7 +29,7 @@ const stagger = {
 const ImagenPanel = ({image, alt}) => {
     
     return (
-        <motion.div variants={stagger} className="imagen">
+        <div variants={stagger} className="w-screen">
             <div>
             <motion.div variants={fadeInUp}>
             <Image
@@ -40,7 +40,7 @@ const ImagenPanel = ({image, alt}) => {
             />
             </motion.div>
             </div>
-        </motion.div>
+        </div>
     )
 }
 
