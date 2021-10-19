@@ -5,7 +5,7 @@ export default [
         id:1,
         pid: 'equipo',
         label: 'Equipo',
-        imagen: equipo
+        Odontotrends: equipo
       },
       {
         id:2,

@@ -12,7 +12,7 @@ const ImagenProfile = ({image}) => {
                     height={300}
                     width={500}
                     src={image}
-                    alt="Picture of the author"
+                    alt="Odontotrends"
                 />
             
         </div>

@@ -15,7 +15,7 @@ const Porti = () => {
         <Layout>
                 <ImagenPanel 
                     image={porti}
-                    alt="Odontotrends hacemos por ti"
+                    alt="Odontotrends"
                 />
                 <Contenedor>
                     <Titulo 

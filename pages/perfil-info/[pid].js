@@ -41,7 +41,7 @@ const Services = () => {
     
     const {
         id,
-        imagen,
+        Odontotrends,
         nombre,
         experiencia,
         formacion,
@@ -50,8 +50,8 @@ const Services = () => {
     return(
         <Layout>
             <ImagenPanel
-                image={imagen}
-                alt="Odontotrends información del perfil"
+                image={Odontotrends}
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

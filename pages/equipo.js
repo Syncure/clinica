@@ -21,7 +21,7 @@ const Equipo = () => {
         <Layout>
             <ImagenPanel 
                 image={equipo}
-                alt="Odontotrends equipo"
+                alt="Odontotrends"
             />
 
             <Contenedor>

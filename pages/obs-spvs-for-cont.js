@@ -17,7 +17,7 @@ const Observacion = () => {
         <Layout>
             <ImagenPanel
                 image={observaciones}
-                alt="Odontotrends observaciones supervisión"
+                alt="Odontotrends"
             />
 
             <Contenedor>

@@ -15,7 +15,7 @@ const Deportiva = () => {
         <Layout>
             <ImagenPanel 
                 image={odontologia}
-                alt="Odontotrends odontología deportiva"
+                alt="Odontotrends"
             />
             
             <div className="w-full bg-blue-600 bg-opacity-75 ">

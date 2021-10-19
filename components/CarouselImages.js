@@ -23,7 +23,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={tercero}
 							sizes="100vw"
-							alt="Calidad de servicio orientado a la hospitalidad del cliente"
+							alt="Odontotrends"
 						/>
 						
 						
@@ -53,7 +53,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={segundo}
 							sizes="100vw"
-							alt="Obtiene una segunda opinión si no está seguro"
+							alt="Odontotrends"
 						/>
 						
 						
@@ -81,7 +81,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={tercero}
 							sizes="100vw"
-							alt="Profesionales experimentados"
+							alt="Odontotrends"
 						/>
 						
 						
@@ -109,7 +109,7 @@ const CarouselImages = () => {
 							layout="responsive"
 							src={cuarto}
 							sizes="100vw"
-							alt="Su hospitalidad tambien es importante"
+							alt="Odontotrends"
 						/>
 						
 						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">

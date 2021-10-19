@@ -15,7 +15,7 @@ const Centro = () => {
         <Layout>
             <ImagenPanel 
                 image={centro}
-                alt="Odontotrends TVP trombosis venosa profunda"
+                alt="Odontotrends"
             />
 
             <Contenedor>

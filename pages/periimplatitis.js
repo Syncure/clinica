@@ -15,7 +15,7 @@ const Periimplatitis = () => {
         <Layout>
             <ImagenPanel
                 image={periimplatitis}
-                alt="Odontotrends periimplatitis"
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

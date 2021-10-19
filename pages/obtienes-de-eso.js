@@ -17,7 +17,7 @@ const Obtener = () => {
         <Layout>
                 <ImagenPanel 
                     image={odonto}
-                    alt="obtienes de eso"
+                    alt="Odontotrends"
                 />
 
                 <Contenedor>

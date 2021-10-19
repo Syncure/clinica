@@ -26,7 +26,7 @@ const AfterMainServicesItems = ({item}) => {
                    image={image}
                    alt="Odontotrends items"
                 /> */}
-                   <Image className="object-cover" width="600" height="400" src={image} alt="Odontotrends items"/>
+                   <Image className="object-cover" width="600" height="400" src={image} alt="Odontotrends"/>
                 </div>
             </div>
             <div className="absolute w-full top-0 bottom-0 right-0 left-0">

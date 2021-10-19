@@ -6,7 +6,7 @@ import Router  from 'next/router';
 
 const PublicacionesUI = ({data}) => {
 
-    const { imagen, titulo, resumen, pid } = data;
+    const { Odontotrends, titulo, resumen, pid } = data;
 
     const redireccionar = () => {
         Router.push({
@@ -20,9 +20,9 @@ const PublicacionesUI = ({data}) => {
             <div className="flex md:flex-row flex-col m-2">
                 <div className="flex-initial inline-flex max-h-52 max-w-sm">
                     <Image 
-                        src={imagen}
+                        src={Odontotrends}
                         className="object-cover"
-                        alt="photo"
+                        alt="Odontotrends"
                     />
                 </div>
                 

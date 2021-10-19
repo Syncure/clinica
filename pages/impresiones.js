@@ -24,7 +24,7 @@ const Impresiones = () => {
     <Layout>
       <ImagenPanel 
         image={fondo}
-        alt="Odontotrends impresiones"  
+        alt="Odontotrends" 
       />
 
       <Contenedor>
@@ -43,42 +43,42 @@ const Impresiones = () => {
           >
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto ">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen7} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen7} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen6} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen6} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen5} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen5} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>  
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen4} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen4} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto ">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen3} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen3} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen2} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen2} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen1} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen1} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>  
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
               <div className="inline-flex h-full">
-                <Image className="object-cover" src={imagen0} width={1050} height={500} alt="" />
+                <Image className="object-cover" src={imagen0} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
           </SlideImage>

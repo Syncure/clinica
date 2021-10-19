@@ -14,7 +14,7 @@ const Estetica = () => {
         <Layout>
             <ImagenPanel 
                 image={blanqueamiento}
-                alt="Odontotrends estética dental"
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

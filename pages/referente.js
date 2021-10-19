@@ -16,7 +16,7 @@ const Referente = () => {
         <Layout>
             <ImagenPanel
                 image={referente}
-                alt="Odontotrends referente"
+                alt="Odontotrends"
             />
             <Contenedor>
                     <Titulo 

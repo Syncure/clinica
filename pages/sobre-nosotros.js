@@ -15,7 +15,7 @@ const index = () => {
         <Layout>
             <ImagenPanel 
                 image={nosotros}
-                alt="Odontotrends sobre nosotros"
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo

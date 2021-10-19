@@ -15,7 +15,7 @@ export default [
     id: 1,
     pid: "gerard-planas",
     nombre: "Dr. Gerard Planas",
-    imagen: profile1,
+    Odontotrends: profile1,
     cargo: "Accionista",
     formacion: [
       {
@@ -61,7 +61,7 @@ export default [
     id: 2,
     pid: "cristian-abreu",
     nombre: "Dr. Cristian Abreu",
-    imagen: profile2,
+    Odontotrends: profile2,
     cargo: "Endodoncista",
     formacion: [
       {
@@ -122,7 +122,7 @@ export default [
     id: 3,
     pid: "carolin-gerckens",
     nombre: "Dr. Carolin Gerckens  M.Sc.",
-    imagen: profile3,
+    OdontotrendsOdontotrends: profile3,
     cargo: "Pareja",
     formacion: [
       {
@@ -153,7 +153,7 @@ export default [
     id: 4,
     pid: "ramon-navas",
     nombre: "Ramon Navas",
-    imagen: profile4,
+    OdontotrendsOdontotrends: profile4,
     cargo: "Fundador",
     formacion: [
       {
@@ -184,7 +184,7 @@ export default [
     id: 5,
     pid: "maria-luisa-parrilla",
     nombre: "Maria Luisa Parrilla",
-    imagen: profile5,
+    Odontotrends: profile5,
     cargo: "Accionista",
     formacion: [
       {
@@ -215,7 +215,7 @@ export default [
     id: 6,
     pid: "cristobal-villaverde",
     nombre: "Cristobal Villaverde",
-    imagen: profile6,
+    Odontotrends: profile6,
     cargo: "Accionista",
     formacion: [
       {
@@ -246,7 +246,7 @@ export default [
     id: 7,
     pid: "khalid-contreras",
     nombre: "Khalid Contreras",
-    imagen: profile7,
+    Odontotrends: profile7,
     cargo: "Accionista",
     formacion: [
       {
@@ -277,7 +277,7 @@ export default [
     id: 8,
     pid: "gabriela-marcoa",
     nombre: "Gabriela Marco",
-    imagen: profile8,
+    Odontotrends: profile8,
     cargo: "Accionista",
     formacion: [
       {
@@ -308,7 +308,7 @@ export default [
     id: 9,
     pid: "leonor-zabala",
     nombre: "Leonor Zabala",
-    imagen: profile9,
+    Odontotrends: profile9,
     cargo: "Accionista",
     formacion: [
       {
@@ -339,7 +339,7 @@ export default [
     id: 10,
     pid: "tomasa-sandoval",
     nombre: "Tomasa Sandoval",
-    imagen: profile10,
+    Odontotrends: profile10,
     cargo: "Accionista",
     formacion: [
       {
@@ -370,7 +370,7 @@ export default [
     id: 11,
     pid: "nieves-lucena",
     nombre: "Nieves Lucena",
-    imagen: profile11,
+    Odontotrends: profile11,
     cargo: "Accionista",
     formacion: [
       {
