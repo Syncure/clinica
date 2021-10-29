@@ -18,7 +18,7 @@ const Layout = ({children}) => {
             </Head>
             
                     <Header />
-                    <div exit={{opacity: 0 }}  className="block">      
+                    <div exit={{opacity: 0 }}  className="overflow-y-hidden">      
                        {children}   
                     </div>
                     <Footer />

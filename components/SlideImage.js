@@ -86,7 +86,7 @@ const SlideImage = ({
 
 	return (
 		<div className="relative max-h-110 w-screen  ">
-			<div className="flex flex-nowrap bg-red-500 relative" ref={slideshow}>
+			<div className="flex flex-nowrap relative" ref={slideshow}>
 				{children}
 			</div>
 			{controles && <div className="absolute top-0 w-full h-full pointer-events-none">
