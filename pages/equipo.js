@@ -7,7 +7,7 @@ import Parrafo from '../components/ui/Parrafo';
 import ParrafoPrincipal from '../components/ui/ParrafoPrincipal';
 import Subtitulo2 from '../components/ui/Subtitulo2';
 import Titulo from '../components/ui/Titulo';
-import equipo from '../images/UI/equipo.jpg';
+import equipo from '../public/panel-uno.jpeg';
 
 import MiembrosData from '../db/MiembrosData';
 import Miembros from '../components/ui/Miembros';

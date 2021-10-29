@@ -2,10 +2,9 @@ import React from 'react';
 import Image from 'next/image';
 import ImagenPanel from './ui/ImagenPanel';
 import SlideImage from './SlideImage';
-import primero from '../public/primero.jpg';
-import segundo from '../public/segundo.jpg';
-import tercero from '../public/tercero.jpg';
-import cuarto from '../public/cuarto.jpg';
+import primero from '../public/panel-uno.jpeg';
+import segundo from '../public/panel-dos.jpeg';
+import tercero from '../public/panel-tres.jpeg';
 
 
 
@@ -14,21 +13,21 @@ const CarouselImages = () => {
 	return (
 		<div className="min-w-full overflow-hidden font-body	">
 
-			<SlideImage controles={true} autoplay={true} velocidad="800" intervalo="9000">
-				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-0 pointer-events-auto ">
+			<SlideImage controles={true} autoplay={false} velocidad="800" intervalo="9000">
+				<div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-0 pointer-events-auto ">
 					
-					<div className="w-screen">
+					<div>
 						<Image
-							className="object-contain object-center"
-							layout="responsive"
-							src={tercero}
-							sizes="100vw"
+							className="object-cover"
+							layout="fill"
+							src={primero}
 							alt="Odontotrends"
+							quality="100"
 						/>
 						
 						
 
-						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						{/* <div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
@@ -39,7 +38,7 @@ const CarouselImages = () => {
 									</p>
 								</div>
 							</div>
-						</div>
+						</div> */}
 
 					</div>
 					
@@ -54,21 +53,22 @@ const CarouselImages = () => {
 							src={segundo}
 							sizes="100vw"
 							alt="Odontotrends"
+							quality="100"
 						/>
 						
 						
-						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						{/* <div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
-										Obtiene una segunda
+										Calidad de servicio orientado a
 									</p>
 									<p className="bg-greenCustom bg-opacity-70">
-										opinión si no está seguro
+										la hospitalidad del cliente
 									</p>
 								</div>
 							</div>
-						</div>
+						</div> */}
 					</div>
 					
 						
@@ -82,52 +82,27 @@ const CarouselImages = () => {
 							src={tercero}
 							sizes="100vw"
 							alt="Odontotrends"
+							quality="100"
 						/>
 						
 						
-						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
+						{/* <div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
 							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50  ">
 								<div className=" flex flex-col my-auto mr-9 w-auto">
 									<p className="bg-blueCustom mb-2 bg-opacity-70">
-										Profesionales
+										Obtiene una segunda
 									</p>
 									<p className="bg-greenCustom bg-opacity-70">
-										experimentados
+										opinión si no está seguro
 									</p>
 								</div>
 							</div>
-						</div>
+						</div> */}
 					</div>
 					
 						
 				</div>
-				<div className="relative max-h-110 min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto">
-					
-					<div className="w-screen">
-						<Image
-							className="object-contain object-center"
-							layout="responsive"
-							src={cuarto}
-							sizes="100vw"
-							alt="Odontotrends"
-						/>
-						
-						<div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-0  bottom-0 top-0 bg-opacity-0">
-							<div className="h-full mensaje flex justify-center w-7/12 bg-blueCustom-light bg-opacity-50   ">
-								<div className=" flex flex-col my-auto mr-9 w-auto">
-									<p className="bg-blueCustom mb-2 bg-opacity-70">
-										Su hospitalidad 
-									</p>
-									<p className="bg-greenCustom bg-opacity-70">
-										tambien es importante
-									</p>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-						
-				</div>
+			
 			</SlideImage>
 		</div>
 	);
