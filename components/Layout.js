@@ -6,7 +6,7 @@ import { motion } from 'framer-motion';
 
 const Layout = ({children}) => {
     return (
-        <main>
+        <main  className="overflow-hidden">
             <Head>
                 <title>ODONTOTRENDS | Clínica Dental</title>
                 <meta title="ODONTOTRENDS | Clínica Dental" />
@@ -18,7 +18,7 @@ const Layout = ({children}) => {
             </Head>
             
                     <Header />
-                    <div exit={{opacity: 0 }}  className="overflow-y-hidden">      
+                    <div exit={{opacity: 0 }}>      
                        {children}   
                     </div>
                     <Footer />

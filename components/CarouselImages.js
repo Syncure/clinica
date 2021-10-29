@@ -13,7 +13,7 @@ const CarouselImages = () => {
 	return (
 		<div className="min-w-full overflow-hidden font-body	">
 
-			<SlideImage controles={true} autoplay={false} velocidad="800" intervalo="9000">
+			<SlideImage controles={true} autoplay={true} velocidad="800" intervalo="9000">
 				<div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-0 pointer-events-auto ">
 					
 					<div>
