@@ -23,9 +23,9 @@ const ProductCard = ({ product }) => {
         alt="imagen del producto"
       /> 
       </div> 
-      <div className="mb-5 truncate text-xs md:text-base text-justify">
+      <div className="mb-5 text-xs md:text-base text-justify">
         <p>{marca} - {nombre}</p>
-        <p>{descripcion}...</p>
+        <p className="truncate w-auto">{descripcion}</p>
         <p className="product__price">
           <small>S/</small>
           <strong>{precio}</strong>
