@@ -87,11 +87,12 @@
         right: 43.86%;   
     }    
 }
-@media (max-width: 4096) {
+@media (min-width: 1001px) {
     .header__responsive {
         display: none;
     }
 }
+/* hidden item */
 @media(max-width: 1000px) {
     .header {
         flex-direction: column;

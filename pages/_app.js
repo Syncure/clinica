@@ -1,12 +1,19 @@
+import client from "../graphql/ApolloClient";
+import PedidoState from '../context/pedido/PedidoState';
+import { ApolloProvider } from "@apollo/client";
+import { AnimatePresence } from 'framer-motion';
 import '../styles/globals.css';
-import { AnimatePresence } from 'framer-motion'
 
 
 function MyApp({ Component, pageProps }) {
   return (
-    <AnimatePresence exitBeforeEnter>
-      <Component {...pageProps} />
-    </AnimatePresence>
+    <ApolloProvider client={client}>
+      <PedidoState>
+        <AnimatePresence exitBeforeEnter>
+          <Component {...pageProps} />
+        </AnimatePresence>
+      </PedidoState>
+    </ApolloProvider>
   )
 }
 

@@ -93,5 +93,11 @@ export default [
         pid: 'laboratorio-dental',
         label: 'Laboratorio dental',
         Odontotrends: laboratorio,
-      }
+      },
+      {
+        id:14,
+        pid: 'productos',
+        label: 'Productos',
+        Odontotrends: laboratorio,
+      },
   ];

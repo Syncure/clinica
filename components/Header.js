@@ -90,7 +90,7 @@ const Header = () => {
 
                 {
                     mostrar && (
-                        <div className="header__responsive bg-blueCustom z-20 ">
+                        <div className="header__responsive bg-blueCustom z-20">
                             <Pacientes__mobile />
                             <Doctores__mobile /> 
                             <Nosotros__mobile />  

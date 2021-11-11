@@ -3,6 +3,9 @@ module.exports = {
   darkMode: false, // or 'media' or 'class'
   theme: {
     extend: {
+      transitionProperty: {
+        'right': 'right'
+      },
       colors: {
         blueCustom: {
           light: '#00a3f4',
