@@ -10,6 +10,7 @@ const SideBar = () => {
 
     useEffect(() => {
         seleccionarCategoria(categoria)
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [categoria]);
     
 

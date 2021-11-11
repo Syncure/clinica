@@ -35,7 +35,7 @@ const Header = () => {
             let width  = stageCanvasRef.current.offsetWidth;
             console.log(width);
         }
-
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [stageCanvasRef, condicional]);
 
 
