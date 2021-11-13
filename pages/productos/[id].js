@@ -1,8 +1,9 @@
-import React, { useState } from "react";
+import React, { useState, useContext, useEffect } from "react";
 import LayoutProducts from "../../components/Productos/LayoutProducts";
 import Imagen from "next/image";
 import { useRouter } from "next/router";
-import { useQuery, gql, useMutation } from "@apollo/client";
+import { useQuery, gql } from "@apollo/client";
+import PedidoContext from "../../context/pedido/PedidoContext";
 
 const OBTENER_PRODUCTO = gql`
   query obtenerProducto($id: ID!) {
@@ -21,14 +22,15 @@ const OBTENER_PRODUCTO = gql`
 `;
 
 const ProductosDetalle = () => {
-  const [cantidad, setCantidad] = useState(1);
-  console.log("====================================");
-  console.log(cantidad);
-  console.log("====================================");
+  const [ calcular, setCalcular ] = useState(false)
   const router = useRouter();
   const {
     query: { id },
   } = router;
+
+  const pedidoContext = useContext(PedidoContext);
+  const { agregarItemCarrito, actualizarCantidadProducto, actualizarTotal } =
+    pedidoContext;
 
   // Consultar Item por ID
   const { data, loading, error } = useQuery(OBTENER_PRODUCTO, {
@@ -37,6 +39,25 @@ const ProductosDetalle = () => {
     },
   });
 
+  useEffect(() => {
+    actualizarTotal();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [calcular]);
+
+  const actualizarCantidad = (e) => {
+    e.preventDefault;
+    const item = {
+      id,
+      cantidad: e,
+    };
+    
+    actualizarCantidadProducto(item);
+    setCalcular(!calcular)
+  };
+
+  const agregarCarrito = async () => {
+    await agregarItemCarrito(producto);
+  };
   if (loading) return "Cargando...";
 
   const { obtenerProducto } = data;
@@ -50,6 +71,20 @@ const ProductosDetalle = () => {
     imagen,
     descripcion,
   } = obtenerProducto;
+
+  const producto = {
+    id,
+    nombre,
+    marca,
+    imagen,
+    precio,
+    proveedor,
+    categoria,
+    existencia,
+    descripcion,
+    stock:existencia,
+    cantidad: 1
+  }
 
   return (
     <LayoutProducts>
@@ -162,11 +197,10 @@ const ProductosDetalle = () => {
               <p>Seleccione Cantidad</p>
               <select
                 name="select"
-                onChange={(e) => setCantidad(Number(e.target.value))}
+                onChange={(e) => actualizarCantidad(Number(e.target.value))}
+                defaultValue={producto.cantidad}
               >
-                <option value="1" defaultValue>
-                  1
-                </option>
+                <option value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
                 <option value="4">4</option>
@@ -180,15 +214,15 @@ const ProductosDetalle = () => {
             </div>
             <button
               className="m-4 bg-white text-greenCustom border-greenCustom rounded-lg border-t-2 border-b-2 w-32 h-10 transition duration-300 ease-in-out  hover:text-white hover:bg-greenCustom"
-            //   onClick={enviarDetalle}
+              onClick={agregarCarrito}
             >
               Agregar Carrito
             </button>
 
             <button
               className="m-4 bg-white text-blueCustom border-blueCustom rounded-lg border-t-2 border-b-2 w-32 h-10 transition duration-300 ease-in-out  hover:text-white hover:bg-blueCustom"
-            //   onClick={enviarDetalle}
-                disabled
+              //   onClick={enviarDetalle}
+              disabled
             >
               Pedir ahora
             </button>

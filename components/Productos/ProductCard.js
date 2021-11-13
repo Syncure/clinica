@@ -35,7 +35,7 @@ const ProductCard = ({ product }) => {
   }
 
   const pedidoContext = useContext(PedidoContext);
-  const { carrito, agregarItemCarrito } = pedidoContext;
+  const { agregarItemCarrito } = pedidoContext;
 
   const enviarDetalle = () => {
     Router.push({
