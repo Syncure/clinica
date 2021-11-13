@@ -2,6 +2,7 @@
 @import url('./header.css');
 @import url('./categorias.css');
 @import url('./producto.css');
+@import url('./Presupuesto.css');
 
 @tailwind base;
 @tailwind components;

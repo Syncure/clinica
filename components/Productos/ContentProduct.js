@@ -1,6 +1,6 @@
-import React,  { useContext, useEffect } from 'react'
+import React,  { useContext } from 'react'
 import PedidoContext from '../../context/pedido/PedidoContext';
-import {gql, useQuery, useLazyQuery} from '@apollo/client';
+import { gql, useQuery } from '@apollo/client';
 import ProductCard from './ProductCard';
 
 const OBTENER_TODOS_PRODUCTOS = gql`
@@ -47,18 +47,20 @@ const ContentProduct = () => {
     if(loading) return 'cargando...'
 
     const { obtenerProductosCategoriaGeneral } = data
-
     return (
-        <div className="flex flex-wrap justify-around">
-            {
-                obtenerProductosCategoriaGeneral.map(product=>(
-                    <ProductCard
-                        key={product.id}
-                        product={product}
-                    />
-                ))
-            }
-        </div>
+        <>
+            <h1 className="text-4xl font-medium">Productos:</h1>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 place-items-center">
+                {
+                    obtenerProductosCategoriaGeneral.map(product=>(
+                        <ProductCard
+                            key={product.id}
+                            product={product}
+                        />
+                    ))
+                }
+            </div>
+        </>
     )
 }
 

@@ -4,7 +4,8 @@ module.exports = {
   theme: {
     extend: {
       transitionProperty: {
-        'right': 'right'
+        'right': 'right',
+        'left': 'left'
       },
       colors: {
         blueCustom: {
