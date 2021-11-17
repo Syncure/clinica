@@ -18,7 +18,7 @@ const CarouselImages = () => {
 					
 					<div>
 						<Image
-							className="object-cover"
+							className="object-cover object-right"
 							layout="fill"
 							src={primero}
 							alt="Odontotrends"
