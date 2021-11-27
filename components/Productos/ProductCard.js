@@ -68,10 +68,10 @@ const ProductCard = ({ product }) => {
         >{marca} - {nombre}</button>
     
         <p onClick={enviarDetalle} className="truncate w-auto">{descripcion}</p>
-        <p className="product__price">
+        {/* <p className="product__price">
           <small>S/</small>
           <strong>{precio}</strong>
-        </p>
+        </p> */}
         {/* <div className="product__rating">
           {Array(rating)
             .fill()

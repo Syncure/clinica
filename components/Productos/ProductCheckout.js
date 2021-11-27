@@ -55,11 +55,11 @@ const ProductCheckout = ({ item }) => {
           <div className="ml-2 mt-2">
             <h1 className="font-bold">{nombre}</h1>
 
-            <div className="border-t-2 border-b-2">
+            {/* <div className="border-t-2 border-b-2">
               <p className="flex items-center my-4 ">
                 <span className="text-xs mb-2 mr-1">Precio: </span>S/{precio}
               </p>
-            </div>
+            </div> */}
 
             <div className="border-b-2">
               <table className="border-none my-4">

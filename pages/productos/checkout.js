@@ -17,16 +17,19 @@ const Checkout = () => {
 
   const formik = useFormik({
     initialValues: {
+      nombre: "",
       email: "",
     },
     validationSchema: Yup.object({
+      nombre: Yup.string().
+      required("Nombre y Apellido obligatorio"),
       email: Yup.string()
         .email("El formato del email es incorrecto")
         .required("Email obligatorio"),
     }),
     onSubmit: (valores) => {
       const { email } = valores;
-      setEnviar(email);
+      setEnviar(valores);
       if (pdfExportComponent.current) {
         if (!email) {
           return null;
@@ -53,23 +56,42 @@ const Checkout = () => {
                 <h1 className="mb-4">Enviar Cotización a mi correo</h1>
                 <div className="flex justify-between items-center flex-col">
                   <form onSubmit={formik.handleSubmit}>
-                    <input
-                      className="appearance-none border-2 border-gray-200 bg-white rounded-xl py-2 w-full text-center text-gray-700 leading-tight focus:outline-none focus:bg-white focus:border-greenCustom"
-                      type="email"
-                      id="email"
-                      value={formik.values.email}
-                      onChange={formik.handleChange}
-                      onBlur={formik.handleBlur}
-                      placeholder="correo@correo.com"
-                    />
+                    <div>
+                      <input
+                        className="appearance-none border-2 my-2 border-gray-200 bg-white rounded-xl py-2 w-full text-center text-gray-700 leading-tight focus:outline-none focus:bg-white focus:border-greenCustom"
+                        type="text"
+                        id="nombre"
+                        value={formik.values.nombre}
+                        onChange={formik.handleChange}
+                        onBlur={formik.handleBlur}
+                        placeholder="Nombre y Apellidos"
+                      />
 
-                    {formik.touched.email && formik.errors.email && (
-                      <div className="border-l-4 border-red-500 my-2">
-                        <h4 className="ml-2 text-red-500">
-                          Error <p>{formik.errors.email}</p>
-                        </h4>
-                      </div>
-                    )}
+                      {formik.touched.nombre && formik.errors.nombre && (
+                        <div className="border-l-4 border-red-500 my-2">
+                          <h4 className="ml-2 text-red-500">
+                            Error <p>{formik.errors.nombre}</p>
+                          </h4>
+                        </div>
+                      )}
+                      <input
+                        className="appearance-none border-2 border-gray-200 bg-white rounded-xl py-2 w-full text-center text-gray-700 leading-tight focus:outline-none focus:bg-white focus:border-greenCustom"
+                        type="email"
+                        id="email"
+                        value={formik.values.email}
+                        onChange={formik.handleChange}
+                        onBlur={formik.handleBlur}
+                        placeholder="correo@correo.com"
+                      />
+
+                      {formik.touched.email && formik.errors.email && (
+                        <div className="border-l-4 border-red-500 my-2">
+                          <h4 className="ml-2 text-red-500">
+                            Error <p>{formik.errors.email}</p>
+                          </h4>
+                        </div>
+                      )}
+                    </div>
 
                     <button
                       className="text-greenCustom mt-2 border-greenCustom bg-white rounded-lg border-t-2 border-b-2 text-sm py-2 w-full transition duration-500 ease-in-out hover:text-white hover:bg-greenCustom"
@@ -90,7 +112,7 @@ const Checkout = () => {
                       carrito={carrito}
                       container={container}
                       total={total}
-                      email={enviar}
+                      datos={enviar}
                     />
                   </div>
                 </div>

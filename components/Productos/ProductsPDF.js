@@ -11,7 +11,7 @@ const ProductsPDF = (props) => {
     container,
     carrito,
     total,
-    email 
+    datos: {email, nombre} 
   } = props;
 
 
@@ -34,6 +34,12 @@ const ProductsPDF = (props) => {
 
           <div className="section__body">
             <h4>Cotización de los articulos seleccionados</h4>
+            <h4>
+              Nombre:{" "}
+              <label>
+                {nombre}
+              </label>
+            </h4>
             <h4>
               Fecha:{" "}
               <label>
