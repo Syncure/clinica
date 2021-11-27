@@ -7,7 +7,7 @@ import * as Yup from "yup";
 import { useFormik } from "formik";
 
 const Checkout = () => {
-  const [enviar, setEnviar] = useState(null);
+  const [datos, setDatos] = useState(null);
 
   const pedidoContext = useContext(PedidoContext);
   const { carrito, total } = pedidoContext;
@@ -28,8 +28,11 @@ const Checkout = () => {
         .required("Email obligatorio"),
     }),
     onSubmit: (valores) => {
+      console.log('====================================');
+      console.log("Se lanza");
+      console.log('====================================');
       const { email } = valores;
-      setEnviar(valores);
+      setDatos(valores);
       if (pdfExportComponent.current) {
         if (!email) {
           return null;
@@ -106,14 +109,17 @@ const Checkout = () => {
                       top: "-1000vw",
                       overflow: "hidden",
                     }}
-                  >
-                    <ProductsPDF
-                      pdfExportComponent={pdfExportComponent}
-                      carrito={carrito}
-                      container={container}
-                      total={total}
-                      datos={enviar}
-                    />
+                  >{
+                    datos && (
+                      <ProductsPDF
+                        pdfExportComponent={pdfExportComponent}
+                        carrito={carrito}
+                        container={container}
+                        total={total}
+                        datos={datos}
+                      /> 
+                    )
+                  }
                   </div>
                 </div>
                 <div className="font-normal mt-14 text-justify">

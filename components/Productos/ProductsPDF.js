@@ -11,9 +11,12 @@ const ProductsPDF = (props) => {
     container,
     carrito,
     total,
-    datos: {email, nombre} 
+    datos
   } = props;
-
+  console.log('====================================');
+  console.log(props);
+  console.log('====================================');
+  const {email, nombre} = datos
 
   useEffect(() => {
     const fecha = new Date();
@@ -25,7 +28,7 @@ const ProductsPDF = (props) => {
 
   return (
     <>
-      <PDFExport  forceProxy={true} proxyURL={`${process.env.MAILER}venta?email=${email}`} proxyTarget={`Data`} ref={pdfExportComponent} paperSize="A4" fileName="presupuesto" key="presupuesto" >
+       <PDFExport  forceProxy={true} proxyURL={`${process.env.MAILER}venta?email=${email}`} proxyTarget={`Data`} ref={pdfExportComponent} paperSize="A4" fileName="presupuesto" key="presupuesto" >
         <div className="body__container" ref={container}>
           <header className="header__container">
             <h1 className="header__title">COTIZACION</h1>
@@ -118,7 +121,7 @@ const ProductsPDF = (props) => {
             </div>
           </div>
         </div>
-      </PDFExport>
+      </PDFExport> 
     </>
   )
 };
