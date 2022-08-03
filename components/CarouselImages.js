@@ -21,6 +21,8 @@ const CarouselImages = () => {
 						<Image
 							className="object-cover object-right"
 							layout="fill"
+							sizes="100vw"
+
 							src={primero}
 							alt="Odontotrends"
 							quality="100"

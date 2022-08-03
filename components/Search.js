@@ -24,11 +24,11 @@ const Search = () => {
                 className="relative"
                 onSubmit = {buscarPage} 
             >
-                <div className="flex items-center">
+                <div className="flex items-center justify-center">
                     <input 
                         type="text"
-                        className="w-48 focus:translate-x-6 pb-2 border-b-2 bg-transparent text-white text-base focus:outline-none focus:border-opacity-100 placeholder-white"
-                        placeholder="BUSCAR"
+                        className="focus:translate-x-6 pb-2 w-32 border-b-2 bg-transparent text-white text-base focus:outline-none focus:border-opacity-100 placeholder-white"
+                        placeholder="Buscar"
                         onChange = {e => setBuscar(e.target.value)}
                     />
                     

@@ -1,20 +1,27 @@
+import PedidoState from "../context/pedido/PedidoState";
 import client from "../graphql/ApolloClient";
-import PedidoState from '../context/pedido/PedidoState';
+import CategoriaState from "../context/categoria/CategoriaState";
+import HoraState from "../context/hora/HoraState";
 import { ApolloProvider } from "@apollo/client";
-import { AnimatePresence } from 'framer-motion';
-import '../styles/globals.css';
-
+import { AnimatePresence } from "framer-motion";
+import "../styles/globals.css";
+import "antd/dist/antd.css";
+import "react-datetime/css/react-datetime.css";
 
 function MyApp({ Component, pageProps }) {
   return (
     <ApolloProvider client={client}>
       <PedidoState>
-        <AnimatePresence exitBeforeEnter>
-          <Component {...pageProps} />
-        </AnimatePresence>
+        <CategoriaState>
+          <HoraState>
+            <AnimatePresence exitBeforeEnter>
+              <Component {...pageProps} />
+            </AnimatePresence>
+          </HoraState>
+        </CategoriaState>
       </PedidoState>
     </ApolloProvider>
-  )
+  );
 }
 
-export default MyApp
+export default MyApp;

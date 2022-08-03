@@ -7,6 +7,6 @@ module.exports = {
   },
   images: {
     domains: ['odontotrends.s3.amazonaws.com', 'odontotrends.s3.sa-east-1.amazonaws.com'],
-    format: 'image/*',
+    // format: 'image/*',
   },
 }
