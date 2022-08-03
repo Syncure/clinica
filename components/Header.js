@@ -47,7 +47,7 @@ const Header = () => {
   const horaContext = useContext(HoraContext);
   const { hora } = horaContext;
 
-  // Modal
+  // Modalss
   const [visible, setVisible] = useState(false);
   const [confirmLoading, setConfirmLoading] = useState(false);
   const [modalText, setModalText] = useState("Programe su cita");
