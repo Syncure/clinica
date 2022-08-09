@@ -31,7 +31,7 @@ const Map = () => {
   return (
     <ReactMapGL
       
-      mapboxApiAccessToken={process.env.MAPBOX_KEY}
+      mapboxApiAccessToken={process.env.MAPBOX}
       mapStyle={`mapbox://styles/syncure/ckt84ms662lku17nke43ddjk0`}
       onViewportChange={nextViewport => setViewport(nextViewport)}
       {...viewport}

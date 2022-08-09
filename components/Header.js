@@ -1,5 +1,7 @@
 import React, { useEffect, useState, useRef, useContext } from "react";
+import { gql, useMutation } from "@apollo/client";
 import { Modal, Form, Input, Radio } from "antd";
+import { toast, ToastContainer } from "react-toastify";
 import Doctores from "./Options/Doctores";
 import Datetime from "react-datetime";
 import moment from "moment";
@@ -35,10 +37,16 @@ const options = [
 ];
 const hoy = moment();
 
+const NUEVA_CITA = gql`
+  mutation NuevaCita($input: InputCita!) {
+    nuevaCita(input: $input)
+  }
+`;
+
 const Header = () => {
   const [mostrar, setMostrar] = useState(false);
   const [nuevo, setNuevo] = useState(null);
-  const [fecha, setFecha] = useState(null);
+  const [fechaSelec, setFecha] = useState(hoy.toDate());
   const [condicional, setCondicional] = useState(true);
   const [dateStart, setDateStart] = useState(hoy.toDate());
 
@@ -51,6 +59,9 @@ const Header = () => {
   const [visible, setVisible] = useState(false);
   const [confirmLoading, setConfirmLoading] = useState(false);
   const [modalText, setModalText] = useState("Programe su cita");
+
+  // Mutation para un nueva categoria
+  const [nuevaCita] = useMutation(NUEVA_CITA);
 
   const mostrarMenu = () => {
     if (!mostrar) {
@@ -71,11 +82,7 @@ const Header = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stageCanvasRef, condicional]);
 
-  const guardarCita = async (e) => {
-    console.log("awa");
-  };
-
-  // Modal
+// Modal
   const showModal = (e) => {
     e.preventDefault();
 
@@ -89,51 +96,59 @@ const Header = () => {
   // Usar formik
   const formik = useFormik({
     initialValues: {
-      nombre: "",
-      apellido: "",
+      nombrePac: "",
+      apellidoPac: "",
       correo: "",
       numero: "",
     },
     validationSchema: Yup.object({
-      nombre: Yup.string().required("Nombre obligatorio"),
-      apellido: Yup.string().required("Apellido obligatorio"),
+      nombrePac: Yup.string().required("Nombre obligatorio"),
+      apellidoPac: Yup.string().required("Apellido obligatorio"),
       correo: Yup.string().email("El formato del email es incorrecto"),
       numero: Yup.number().typeError("Debe ser un número", NaN),
     }),
     onSubmit: async (valores) => {
       setConfirmLoading(true);
-      console.log("Asdadasdasdasd");
-      console.log(valores);
       setVisible(false);
       setConfirmLoading(false);
 
+      try {
+        const { nombrePac, apellidoPac, correo, numero } = valores;
+        const { id, nombre, apellido, horario } = hora;
 
+        let esNuevo;
 
-      //   try {
-      //     const { data } = await nuevoPaciente({
-      //       variables: {
-      //         input: {
-      //           nombre,
-      //           apellido,
-      //           email,
-      //           tipDoc,
-      //           docNum: num,
-      //           sexo: tipoSexo,
-      //           direccion,
-      //           distrito,
-      //           nacimiento: fechaNacimiento,
-      //           celular: cel,
-      //           celularAux: celAux,
-      //           conocio: conocimiento === "Otros" ? mensajeOtros : conocimiento,
-      //         },
-      //       },
-      //     });
+        if (nuevo === "Si") {
+          esNuevo = true;
+        } else {
+          esNuevo = false;
+        }
 
-      //     toast.success("Agregado correctamente");
-      //   } catch (error) {
-      // console.log(error);
-      // setMensaje(error.message);
-      // toast.error(error.message);
+        const { data } = await nuevaCita({
+          variables: {
+            input: {
+              horaId: id,
+              medicoNom: nombre,
+              medicoApe: apellido,
+              nuevo: esNuevo,
+              atendido: "No",
+              nombre: nombrePac,
+              apellido: apellidoPac,
+              email: correo,
+              especialidad: categoria,
+              celular: Number(numero),
+              fecha: horario,
+            },
+          },
+        });
+        toast.success(data.nuevaCita, {
+          closeOnClick: true,
+          position: toast.POSITION.BOTTOM_RIGHT,
+        });
+      } catch (error) {
+        console.log(error);
+        toast.error(error.message);
+      }
     },
   });
 
@@ -142,8 +157,15 @@ const Header = () => {
   const validarFecha = (current) => {
     return current.isAfter(yesterday);
   };
+
+  const obtenerFecha = (e) => {
+    setFecha(e._d);
+  };
+
   return (
     <header className="font-body">
+      <ToastContainer theme="light" />
+
       <Modal
         visible={visible}
         confirmLoading={confirmLoading}
@@ -156,7 +178,6 @@ const Header = () => {
           onFinish={formik.handleSubmit}
           name="datos_cliente"
           scrollToFirstError={false}
-          className=""
         >
           <div className="">
             <Form.Item
@@ -173,7 +194,7 @@ const Header = () => {
                 type="text"
                 id="nuevo"
                 options={options}
-                onChange={e => setNuevo(e.target.value)}
+                onChange={(e) => setNuevo(e.target.value)}
               />
             </Form.Item>
             <Form.Item
@@ -188,9 +209,9 @@ const Header = () => {
             >
               <Input
                 type="text"
-                id="nombre"
+                id="nombrePac"
                 placeholder="Ingresar nombres"
-                value={formik.values.nombre}
+                value={formik.values.nombrePac}
                 onChange={formik.handleChange}
                 onBlur={formik.handleBlur}
               ></Input>
@@ -207,15 +228,15 @@ const Header = () => {
             >
               <Input
                 type="text"
-                id="apellido"
+                id="apellidoPac"
                 placeholder="Ingresar apellido"
-                value={formik.values.apellido}
+                value={formik.values.apellidoPac}
                 onChange={formik.handleChange}
                 onBlur={formik.handleBlur}
               />
             </Form.Item>
             <Form.Item
-              name="Correo"
+              name="correo"
               label="Correo"
               rules={[
                 {
@@ -234,29 +255,30 @@ const Header = () => {
               />
             </Form.Item>
             <Form.Item
-              name="celular"
+              name="numero"
               label="Número de celular:"
               rules={[
                 {
+                  max: 9,
                   required: true,
                   message: "Número de celular requerido",
                 },
               ]}
             >
               <Input
-                type="number"
                 id="numero"
+                prefix="+51"
                 placeholder="Número de celular"
                 maxLength={9}
+                max={9}
                 value={formik.values.numero}
                 onChange={formik.handleChange}
-                onBlur={formik.handleBlur}
+                style={{
+                  width: "100%",
+                }}
               />
             </Form.Item>
-            <Form.Item
-              name="categoria"
-              label="Tratamiento"
-            >
+            <Form.Item name="categoria" label="Tratamiento">
               <SelectCategoria />
             </Form.Item>
             <Form.Item
@@ -277,31 +299,29 @@ const Header = () => {
                 showNow={true}
                 closeOnSelect={true}
                 closeOnClickOutside={true}
-                value={e => setFecha(e.target.value)}
+                onChange={obtenerFecha}
               />
             </Form.Item>
-            <Form.Item
-              name="hora"
-              label="Hora"
-            >
-              <SelectHora />
+            <Form.Item name="hora" label="Hora">
+              <SelectHora fecha={fechaSelec} />
             </Form.Item>
           </div>
 
           {/* <div className="w-full mt-8 flex justify-end items-center space-x-4"> */}
-            <button
-              type="submit"
-              className="px-6 py-1 text-white bg-blueCustom-light rounded-md border border-solid hover:bg-white hover:text-blueCustom hover:border-blueCustom"
-            >
-              Si
-            </button>
-            <button
-              type="button"
-              onClick={handleCancel}
-              className="px-6 py-1 text-gray-600 bg-white rounded-md border border-solid border-gray-600 hover:text-blueCustom hover:border-blueCustom"
-            >
-              No
-            </button>
+          <button
+            type="submit"
+            className="px-6 py-1 text-white bg-blueCustom-light rounded-md border border-solid hover:bg-white hover:text-blueCustom hover:border-blueCustom"
+          >
+            Programar Cita
+          </button>
+          <button
+            type="button"
+            onClick={handleCancel}
+            className="px-6 py-1 ml-2 text-gray-600 bg-white rounded-md border border-solid border-gray-600 hover:text-blueCustom hover:border-blueCustom"
+          >
+            Cancelar
+          </button>
+
           {/* </div> */}
         </Form>
       </Modal>

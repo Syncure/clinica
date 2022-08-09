@@ -25,7 +25,7 @@ const CategoriaState = ({ children }) => {
   return (
       <CategoriaContext.Provider
         value={{
-          categorias: state.categorias,
+          categoria: state.categoria,
           obtenerDataCategoria,
         }}
       >

@@ -7,6 +7,7 @@ import { AnimatePresence } from "framer-motion";
 import "../styles/globals.css";
 import "antd/dist/antd.css";
 import "react-datetime/css/react-datetime.css";
+import "react-toastify/dist/ReactToastify.css";
 
 function MyApp({ Component, pageProps }) {
   return (

@@ -29,8 +29,9 @@ const SelectCategoria = () => {
   return (
     <>
       <Select
+        className="border"
         options={obtenerCategorias}
-        onChange={(opcion) => obtenerDataCategoria(opcion)}
+        onChange={(opcion) => obtenerDataCategoria(opcion.nombre)}
         getOptionLabel={(opciones) => opciones.nombre}
         getOptionValue={(opciones) => opciones._id}
         placeholder={"Selecciona tratamiento"}
