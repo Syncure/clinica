@@ -55,7 +55,7 @@ const SelectCategoria = ({ fecha }) => {
           diaTraducido = "Mar";
           break;
         case "Wed":
-          diaTraducido = "Mie";
+          diaTraducido = "Mié";
           break;
         case "Thu":
           diaTraducido = "Jue";

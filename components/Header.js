@@ -1,6 +1,6 @@
 import React, { useEffect, useState, useRef, useContext } from "react";
 import { gql, useMutation } from "@apollo/client";
-import { Modal, Form, Input, Radio } from "antd";
+import { Modal, Form, Input, Radio, Button } from "antd";
 import { toast, ToastContainer } from "react-toastify";
 import Doctores from "./Options/Doctores";
 import Datetime from "react-datetime";
@@ -51,10 +51,9 @@ const Header = () => {
   const [dateStart, setDateStart] = useState(hoy.toDate());
 
   const categoriaContext = useContext(CategoriaContext);
-  const { categoria } = categoriaContext;
+  const { categoria, obtenerDataCategoria } = categoriaContext;
   const horaContext = useContext(HoraContext);
-  const { hora } = horaContext;
-
+  const { hora, obtenerDataHora } = horaContext;
   // Modalss
   const [visible, setVisible] = useState(false);
   const [confirmLoading, setConfirmLoading] = useState(false);
@@ -62,7 +61,6 @@ const Header = () => {
 
   // Mutation para un nueva categoria
   const [nuevaCita] = useMutation(NUEVA_CITA);
-
   const mostrarMenu = () => {
     if (!mostrar) {
       setMostrar(true);
@@ -73,19 +71,9 @@ const Header = () => {
 
   const stageCanvasRef = useRef(null);
 
-  useEffect(() => {
-    if (stageCanvasRef.current) {
-      let height = stageCanvasRef.current.offsetHeight;
-      let width = stageCanvasRef.current.offsetWidth;
-      console.log(width);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [stageCanvasRef, condicional]);
-
 // Modal
   const showModal = (e) => {
     e.preventDefault();
-
     setVisible(true);
   };
 
@@ -114,8 +102,14 @@ const Header = () => {
 
       try {
         const { nombrePac, apellidoPac, correo, numero } = valores;
-        const { id, nombre, apellido, horario } = hora;
 
+        if (!categoria) return null
+
+        if(!hora || !categoria) return ( toast.error("Por favor, seleccione una hora disponible", {
+          closeOnClick: true,
+          position: toast.POSITION.BOTTOM_RIGHT,
+        }))
+        const { id, nombre, apellido, horario } = hora;
         let esNuevo;
 
         if (nuevo === "Si") {
@@ -123,7 +117,7 @@ const Header = () => {
         } else {
           esNuevo = false;
         }
-
+        console.log(categoria);
         const { data } = await nuevaCita({
           variables: {
             input: {
@@ -135,19 +129,28 @@ const Header = () => {
               nombre: nombrePac,
               apellido: apellidoPac,
               email: correo,
+              fechaPuesta: fechaSelec,
               especialidad: categoria,
               celular: Number(numero),
               fecha: horario,
             },
           },
         });
+        // Limpiar state
+        console.log("A");
+        obtenerDataHora(null)
         toast.success(data.nuevaCita, {
           closeOnClick: true,
           position: toast.POSITION.BOTTOM_RIGHT,
         });
+        console.log("B");
       } catch (error) {
+        console.log("C");
         console.log(error);
-        toast.error(error.message);
+        toast.error(error.message, {
+          closeOnClick: true,
+          position: toast.POSITION.BOTTOM_RIGHT,
+        });
       }
     },
   });
@@ -391,6 +394,7 @@ const Header = () => {
             </a>
           </Link>
           <button
+            type="button"
             onClick={showModal}
             className="p-2 text-white rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-greenCustom hover:bg-white hover:border-opacity-0"
           >

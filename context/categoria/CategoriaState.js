@@ -10,7 +10,7 @@ import {
 const CategoriaState = ({ children }) => {
   // State de paciente
   const initialState = {
-    categoria: null,
+    categoria: "",
   };
 
   const [state, dispatch] = useReducer(CategoriaReducer, initialState);
