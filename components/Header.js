@@ -137,16 +137,12 @@ const Header = () => {
           },
         });
         // Limpiar state
-        console.log("A");
         obtenerDataHora(null)
         toast.success(data.nuevaCita, {
           closeOnClick: true,
           position: toast.POSITION.BOTTOM_RIGHT,
         });
-        console.log("B");
       } catch (error) {
-        console.log("C");
-        console.log(error);
         toast.error(error.message, {
           closeOnClick: true,
           position: toast.POSITION.BOTTOM_RIGHT,

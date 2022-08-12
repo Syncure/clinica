@@ -65,7 +65,29 @@ const SelectCategoria = ({ fecha }) => {
           break;
       }
 
-      setDiasDisponibles(filtrarFechas(diaTraducido))
+      setDiasDisponibles(filtrarFechas(diaTraducido).map((item) => {
+      const regex = /(\d+)/g; // Será utilizado como filtro
+      const hora = item.horario.match(regex); // Obtener hora
+        if(hora[0] > 12){
+          return {
+            ...item,
+            horario:`${hora[0] - 12} : ${hora[1]} PM`
+          }
+        }
+        else if (hora[0] === 12){
+          return {
+            ...item,
+            horario:`${hora[0]} : ${hora[1]} PM`
+          }
+        }
+        else{
+          return {
+            ...item,
+            horario:`${hora[0]} : ${hora[1]} AM`
+          }
+        }
+      }));
+
     };
     traducirDia();
   }, [categoria, fecha]);
@@ -86,7 +108,6 @@ const SelectCategoria = ({ fecha }) => {
   const filtrarFechas = (dia) => {
     return obtenerHorasEspecialidad.filter(item => item.horario.substring(0,3) === dia);
   }
-
   return (
     <>
       <Select
