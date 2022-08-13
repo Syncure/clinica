@@ -392,7 +392,7 @@ const Header = () => {
           <button
             type="button"
             onClick={showModal}
-            className="p-2 text-white rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-greenCustom hover:bg-white hover:border-opacity-0"
+            className="p-2  text-white rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-greenCustom hover:bg-white hover:border-opacity-0"
           >
             Programe su cita
           </button>
@@ -416,11 +416,18 @@ const Header = () => {
             <Link href="/contacto">
               <a
                 href=""
-                className="items mr-2 px-2 py-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+                className="items mr-2  p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
               >
                 Contacto
               </a>
             </Link>
+            <button
+            type="button"
+            onClick={showModal}
+            className="p-2 text-white mb-2 rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-blueCustom hover:bg-white hover:border-opacity-0"
+          >
+            Programe su cita
+          </button>
             <Search />
           </div>
         )}
