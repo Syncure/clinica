@@ -116,7 +116,7 @@ const SelectCategoria = ({ fecha }) => {
         getOptionLabel={(opciones) => opciones.horario}
         getOptionValue={(opciones) => opciones.id}
         placeholder={"Seleccionar hora"}
-        noOptionsMessage={() => "Sin horas disponibles"}
+        noOptionsMessage={() => "Seleccione un tratamiento"}
       />
     </>
   );

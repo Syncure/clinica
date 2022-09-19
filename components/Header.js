@@ -117,18 +117,17 @@ const Header = () => {
         } else {
           esNuevo = false;
         }
-        console.log(categoria);
         const { data } = await nuevaCita({
           variables: {
             input: {
               horaId: id,
-              medicoNom: nombre,
-              medicoApe: apellido,
+              medicoNom: nombre.toUpperCase(),
+              medicoApe: apellido.toUpperCase(),
               nuevo: esNuevo,
               atendido: "No",
-              nombre: nombrePac,
-              apellido: apellidoPac,
-              email: correo,
+              nombre: nombrePac.toUpperCase(),
+              apellido: apellidoPac.toUpperCase(),
+              email: correo.toUpperCase(),
               fechaPuesta: fechaSelec,
               especialidad: categoria,
               celular: Number(numero),
