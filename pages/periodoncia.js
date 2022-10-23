@@ -36,7 +36,7 @@ const Periodoncia = () => {
         <p>
           La periodontitis es una enfermedad infecciosa peligrosa causada por
           bacterias que recubren las encías y la superficie de los dientes con
-          una especie de "biopelícula" que, si no se trata, se vuelve cada vez
+          una especie de &#34;biopelícula&#34; que, si no se trata, se vuelve cada vez
           más fuerte. Cuanto más crece esta biopelícula, más agresivas también
           se vuelven las bacterias. Se forman bolsas de encías, en las que el
           tejido se inflama.

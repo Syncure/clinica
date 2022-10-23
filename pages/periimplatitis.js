@@ -44,7 +44,7 @@ const Periimplatitis = () => {
 
         <p>
           Si la membrana mucosa finalmente se inflama, el dentista lo llama
-          "mucositis". Allana el camino para una posible periimplantitis y
+          &#34;mucositis&#34;. Allana el camino para una posible periimplantitis y
           debilita el tejido dental al reducir el flujo sanguíneo; las defensas
           en esta área comienzan a disminuir. Si esta situación no se reconoce y
           se trata, los gérmenes pronto pueden no solo inflamar la membrana
