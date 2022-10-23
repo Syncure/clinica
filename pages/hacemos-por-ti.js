@@ -23,11 +23,11 @@ const Porti = () => {
                 />
 
                 <ParrafoPrincipal 
-                    parrafoPrincipal="El Dental Center Essen es el centro de implantología y periodoncia de la región. Especialistas líderes con muchos años de experiencia, habilidades especiales y métodos de tratamiento especiales trabajan aquí en la salud dental y las dentaduras postizas de sus pacientes altamente satisfechos. La atención se centra en las personas y en el asesoramiento informativo y transparente de nuestro experimentado equipo."
+                    parrafoPrincipal="La Clínica Dental Odontotrends es el centro de implantología y periodoncia de la región. Especialistas líderes con muchos años de experiencia, habilidades especiales y métodos de tratamiento especiales trabajan aquí en la salud dental y las dentaduras postizas de sus pacientes altamente satisfechos. La atención se centra en las personas y en el asesoramiento informativo y transparente de nuestro experimentado equipo."
                 />
 
                 <Parrafo 
-                    parrafo="Si bien el moderno equipamiento técnico y médico del Essen Dental Center garantiza la máxima calidad, nuestros pacientes disfrutan del agradable confort de nuestras salas de tratamiento, así como de la programación profesional de los tratamientos, lo que significa que apenas hay tiempos de espera. También es importante para nosotros brindar a nuestros pacientes una atención óptima antes, durante y después del tratamiento."
+                    parrafo="Si bien el moderno equipamiento técnico y médico de la Clínica Dental Odontotrends garantiza la máxima calidad, nuestros pacientes disfrutan del agradable confort de nuestras salas de tratamiento, así como de la programación profesional de los tratamientos, lo que significa que apenas hay tiempos de espera. También es importante para nosotros brindar a nuestros pacientes una atención óptima antes, durante y después del tratamiento."
                 />
 
                 <Subtitulo 

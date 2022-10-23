@@ -11,5 +11,10 @@ export default [
         id:2,
         pid: 'impresiones',
         label: 'Impresiones',   
+      },
+      {
+        id:3,
+        pid: 'sobre-nosotros',
+        label: 'Conoce más sobre nosotros',   
       }
   ];

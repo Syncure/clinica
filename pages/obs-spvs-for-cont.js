@@ -26,7 +26,7 @@ const Observacion = () => {
                 />
 
                 <ParrafoPrincipal 
-                    parrafoPrincipal="En el Centro Dental de Essen se colocan más de 2000 implantes cada año y se realizan tratamientos quirúrgicos todos los días. El enfoque aquí está en los procesos y técnicas modernas. La TVP para intervenciones implantológicas, el microscopio quirúrgico para la resección de la punta de la raíz, la microsierra según el Prof. Khoury y la cirugía piezoeléctrica para el aumento óseo son compañeros de tratamiento diario."
+                    parrafoPrincipal="En la Clínica Dental Odontotrends se colocan más de 2000 implantes cada año y se realizan tratamientos quirúrgicos todos los días. El enfoque aquí está en los procesos y técnicas modernas. La TVP para intervenciones implantológicas, el microscopio quirúrgico para la resección de la punta de la raíz, la microsierra según el Prof. Khoury y la cirugía piezoeléctrica para el aumento óseo son compañeros de tratamiento diario."
                 />
 
                 <Parrafo 

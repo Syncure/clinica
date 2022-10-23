@@ -30,11 +30,11 @@ const Obtener = () => {
                     />    
 
                     <Parrafo 
-                        parrafo="El Dental Center Essen es el centro especializado en implantología y periodoncia de la región. Especialistas líderes con habilidades especiales y métodos de tratamiento especiales trabajan aquí en la salud dental y las dentaduras postizas de sus pacientes altamente satisfechos."
+                        parrafo="La Clínica Dental Odontotrends es el centro especializado en implantología y periodoncia de la región. Especialistas líderes con habilidades especiales y métodos de tratamiento especiales trabajan aquí en la salud dental y las dentaduras postizas de sus pacientes altamente satisfechos."
                     />              
 
                     <Parrafo 
-                        parrafo={`Desde la fundación del Dental Center Essen por el Dr. Céntrese en Jürgen Oberbeckmann. " Nuestro equipo experimentado concede gran importancia al asesoramiento informativo y transparente", dice el Dr. Abramowski, socio del centro dental. Dr. Gerckens, también socio, subraya este punto de vista: “Queremos que nuestros pacientes se sientan cómodos con nosotros. Por eso nos tomamos mucho tiempo para dar consejos y señalar alternativas de tratamiento ”. De esta manera, los pacientes reciben una atención óptima antes, durante y después del tratamiento.`}
+                        parrafo={`Desde la fundación de la Clínica Dental Odontotrends por el Dr. Céntrese en Jürgen Oberbeckmann. " Nuestro equipo experimentado concede gran importancia al asesoramiento informativo y transparente", dice el Dr. Abramowski, socio del centro dental. Dr. Gerckens, también socio, subraya este punto de vista: “Queremos que nuestros pacientes se sientan cómodos con nosotros. Por eso nos tomamos mucho tiempo para dar consejos y señalar alternativas de tratamiento ”. De esta manera, los pacientes reciben una atención óptima antes, durante y después del tratamiento.`}
                     /> 
                 </Contenedor>
         </Layout>

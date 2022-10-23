@@ -24,12 +24,12 @@ const Referente = () => {
                     />
                     <ParrafoPrincipal
                         parrafoPrincipal='Estaremos encantados de que se acerque a nosotros como co-tratador de sus pacientes y podamos ganarnos su confianza como compañeros y socios. 
-                        Para las prácticas de referencia, el departamento de cirugía oral del Essen Dental Center ofrece amplios servicios en cirugía oral e implantología para pacientes ambulatorios.'
+                        Para las prácticas de referencia, el departamento de cirugía oral de la Clínica Dental Odontotrends ofrece amplios servicios en cirugía oral e implantología para pacientes ambulatorios.'
                     />
 
                     <Parrafo 
                         parrafo='Estaremos encantados de que se acerque a nosotros como co-tratador de sus pacientes y podamos ganarnos su confianza como compañeros y socios. 
-                        Para las prácticas de referencia, el departamento de cirugía oral del Essen Dental Center ofrece amplios servicios en cirugía oral e implantología para pacientes ambulatorios.'
+                        Para las prácticas de referencia, el departamento de cirugía oral de la Clínica Dental Odontotrends ofrece amplios servicios en cirugía oral e implantología para pacientes ambulatorios.'
                     />
 
                     <Subtitulo 
@@ -61,11 +61,11 @@ const Referente = () => {
                     />
 
                     <Parrafo 
-                        parrafo='La tomografía computarizada (TC) fue ayer, en el Centro Dental de Essen utilizamos la tomografía de volumen (TVP) digital (o dental), la tecnología de rayos X digital más moderna que ofrece la odontología, la medicina oral y maxilofacial. Las ventajas importantes:'
+                        parrafo='La tomografía computarizada (TC) fue ayer, en la Clínica Dental Odontotrends utilizamos la tomografía de volumen (TVP) digital (o dental), la tecnología de rayos X digital más moderna que ofrece la odontología, la medicina oral y maxilofacial. Las ventajas importantes:'
                     />
 
                     <p className="mb-4 text-base">
-                    Pero el mercado de los implantes es confuso para la gente común. ¿En quién puede confiar realmente como paciente? En el Centro Dental de Essen damos respuestas muy sencillas. Con más de 2.000 implantes que utilizamos cada año, el implantólogo de renombre tiene las siguientes características en nuestra opinión:
+                    Pero el mercado de los implantes es confuso para la gente común. ¿En quién puede confiar realmente como paciente? En la Clínica Dental Odontotrends damos respuestas muy sencillas. Con más de 2.000 implantes que utilizamos cada año, el implantólogo de renombre tiene las siguientes características en nuestra opinión:
                     </p>
 
                     <ItemList 

@@ -23,7 +23,7 @@ const index = () => {
                 />
 
                 <ParrafoPrincipal 
-                    parrafoPrincipal="El Centro Dental de Essen se caracteriza por ofrecer amplios servicios dentales, colaboración de confianza, colaboraciones exitosas y una amplia gama de oportunidades de información y capacitación."
+                    parrafoPrincipal="La Clínica Dental Odontotrends se caracteriza por ofrecer amplios servicios dentales, colaboración de confianza, colaboraciones exitosas y una amplia gama de oportunidades de información y capacitación."
                 />
 
                 <Parrafo 
@@ -31,7 +31,7 @@ const index = () => {
                 />
 
                 <Parrafo 
-                    parrafo="Ya sea que ustedes mismos, como referentes, quieran contactarnos para que los manejemos en base a nuestra diversa gama de servicios junto con sus pacientes, o si están interesados ​​en una cooperación exitosa en implantología, tienen: El Centro Dental Essen es un servicio moderno y actual de la ciencia. y por lo tanto el contacto adecuado para una cooperación de confianza y agradecimiento."
+                    parrafo="Ya sea que ustedes mismos, como referentes, quieran contactarnos para que los manejemos en base a nuestra diversa gama de servicios junto con sus pacientes, o si están interesados ​​en una cooperación exitosa en implantología, tienen: La Clínica Dental Odontotrends es un servicio moderno y actual de la ciencia. y por lo tanto el contacto adecuado para una cooperación de confianza y agradecimiento."
                 />
 
                 <Parrafo

@@ -29,7 +29,7 @@ const Contenedor = ({children}) => {
     return (
         <motion.div 
             variants={stagger}
-            className="flex justify-center"
+            className="flex justify-center text-justify mt-3 text-xl" 
         >
                 <motion.div 
                     variants={fadeInUp}

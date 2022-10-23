@@ -32,7 +32,7 @@ const Impresiones = () => {
 
         <Subtitulo2 text="Obtenga una primera impresión del ambiente del Dental Center Essen" />
 
-        <Parrafo parrafo="Ya sea en la recepción o en las salas de tratamiento: El Centro Dental de Essen no solo es lo último en odontología. La modernidad y el confort no son en modo alguno excluyentes, sino que se funden en un ambiente en el que nuestros pacientes pueden sentirse cómodos en un ambiente agradable y relajado." />
+        <Parrafo parrafo="Ya sea en la recepción o en las salas de tratamiento: Clínica Dental Odontotrends no solo es lo último en odontología. La modernidad y el confort no son en modo alguno excluyentes, sino que se funden en un ambiente en el que nuestros pacientes pueden sentirse cómodos en un ambiente agradable y relajado." />
 
         <div className="min-w-full overflow-hidden mb-12">
           <SlideImage

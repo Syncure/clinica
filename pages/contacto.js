@@ -25,7 +25,7 @@ const Contacto = () => {
                     />
 
                     <Subtitulo 
-                        subTitulo="Su camino al centro dental en Essen en el Elisabeth Hospital"
+                        subTitulo="Su camino al centro dental en Odontotrends en el Elisabeth Hospital"
                     />
 
                     <Parrafo 
