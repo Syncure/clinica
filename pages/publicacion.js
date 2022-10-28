@@ -15,10 +15,10 @@ const Publicacion = () => {
             src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FOdontotrends21&tabs=timeline&width=1200&height=1000&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
             className="flex mx-auto px-auto items-center place-content-center place-self-center justify-self-center border-none overflow-hidden"
             scrolling="no"
-            frameborder="0"
+            frameBorder="0"
             width={500}
             height={500}
-            allowfullscreen="true"
+            allowFullScreen="true"
             allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
           />
         </div>
@@ -30,8 +30,8 @@ const Publicacion = () => {
             scrolling="no"
             width={500}
             height={500}
-            frameborder="0"
-            allowfullscreen="true"
+            frameBorder="0"
+            allowFullScreen="true"
             allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
           />
         </div>
