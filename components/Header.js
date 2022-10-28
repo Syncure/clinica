@@ -113,9 +113,9 @@ const Header = () => {
         let esNuevo;
 
         if (nuevo === "Si") {
-          esNuevo = true;
-        } else {
           esNuevo = false;
+        } else {
+          esNuevo = true;
         }
         const { data } = await nuevaCita({
           variables: {
@@ -212,7 +212,7 @@ const Header = () => {
                 value={formik.values.nombrePac}
                 onChange={formik.handleChange}
                 onBlur={formik.handleBlur}
-              ></Input>
+              />
             </Form.Item>
             <Form.Item
               name="apellido"
@@ -372,7 +372,7 @@ const Header = () => {
           <Pacientes />
           <Doctores />
           <Nosotros />
-          <Link href="/publicaciones">
+          <Link href="/publicacion">
             <a
               href=""
               className="px-2 py-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"

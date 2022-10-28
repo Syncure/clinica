@@ -4,7 +4,7 @@ import CategoriaReducer from "./CategoriaReducer";
 
 
 import {
-    OBTENER_CATEGORIA_DATA    
+          
 } from "../../types";
 
 const CategoriaState = ({ children }) => {
