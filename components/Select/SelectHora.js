@@ -103,6 +103,12 @@ const SelectCategoria = ({ fecha }) => {
         <p>Selecciona un tratamiento</p>
       </div>
     );
+  if (!fecha)
+    return (
+      <div className="mt-2">
+        <p>Selecciona una fecha</p>
+      </div>
+    );
   const { obtenerHorasEspecialidad } = data;
 
   const filtrarFechas = (dia) => {

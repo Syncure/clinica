@@ -129,7 +129,7 @@ const Header = () => {
               apellido: apellidoPac.toUpperCase(),
               email: correo.toUpperCase(),
               fechaPuesta: fechaSelec,
-              especialidad: categoria,
+              especialidad: categoria.toUpperCase(),
               celular: Number(numero),
               fecha: horario,
             },
