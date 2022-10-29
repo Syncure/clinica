@@ -63,6 +63,9 @@ const SelectCategoria = ({ fecha }) => {
         case "Fri":
           diaTraducido = "Vie";
           break;
+        case "Sat":
+          diaTraducido = "Sab";
+          break;
       }
 
       setDiasDisponibles(filtrarFechas(diaTraducido).map((item) => {
