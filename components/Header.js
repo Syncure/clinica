@@ -71,7 +71,7 @@ const Header = () => {
 
   const stageCanvasRef = useRef(null);
 
-// Modal
+  // Modal
   const showModal = (e) => {
     e.preventDefault();
     setVisible(true);
@@ -103,12 +103,13 @@ const Header = () => {
       try {
         const { nombrePac, apellidoPac, correo, numero } = valores;
 
-        if (!categoria) return null
+        if (!categoria) return null;
 
-        if(!hora || !categoria) return ( toast.error("Por favor, seleccione una hora disponible", {
-          closeOnClick: true,
-          position: toast.POSITION.BOTTOM_RIGHT,
-        }))
+        if (!hora || !categoria)
+          return toast.error("Por favor, seleccione una hora disponible", {
+            closeOnClick: true,
+            position: toast.POSITION.BOTTOM_RIGHT,
+          });
         const { id, nombre, apellido, horario } = hora;
         let esNuevo;
 
@@ -136,7 +137,7 @@ const Header = () => {
           },
         });
         // Limpiar state
-        obtenerDataHora(null)
+        obtenerDataHora(null);
         toast.success(data.nuevaCita, {
           closeOnClick: true,
           position: toast.POSITION.BOTTOM_RIGHT,
@@ -391,9 +392,9 @@ const Header = () => {
           <button
             type="button"
             onClick={showModal}
-            className="p-2  text-white rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-greenCustom hover:bg-white hover:border-opacity-0"
+            className="text-white py-2 hover:border-current text-lg transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
           >
-            Programe su cita
+            Agende su cita
           </button>
 
           <Search />
@@ -415,18 +416,18 @@ const Header = () => {
             <Link href="/contacto">
               <a
                 href=""
-                className="items mr-2  p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+                className="items mr-2 p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
               >
                 Contacto
               </a>
             </Link>
             <button
-            type="button"
-            onClick={showModal}
-            className="p-2 text-white mb-2 rounded-md border-b-2 border-solid text-lg transition ease-in-out duration-700 hover:text-blueCustom hover:bg-white hover:border-opacity-0"
-          >
-            Programe su cita
-          </button>
+              type="button"
+              onClick={showModal}
+              className="items mr-2 p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+            >
+              Agende su cita
+            </button>
             <Search />
           </div>
         )}

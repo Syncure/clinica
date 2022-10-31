@@ -27,7 +27,7 @@ const Search = () => {
                 <div className="flex items-center justify-center">
                     <input 
                         type="text"
-                        className="focus:translate-x-6 pb-2 w-32 border-b-2 bg-transparent text-white text-base focus:outline-none focus:border-opacity-100 placeholder-white"
+                        className=" pb-2 w-24 border-b-2 bg-transparent text-white text-base focus:outline-none focus:border-opacity-100 placeholder-white"
                         placeholder="Buscar"
                         onChange = {e => setBuscar(e.target.value)}
                     />
