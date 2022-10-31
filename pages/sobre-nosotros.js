@@ -52,7 +52,7 @@ const SobreNosotros = () => {
 
         <p>
           El 18 de marzo del 2021, nace Odontotrends S.A.C. como una clínica dental bajo las dos filosofías japonesas 
-         <strong> Omotenashi</strong> y <strong>Kaizen</strong>   , que se traducen en "servicio al cliente" y "mejora continua". 
+         <strong> Omotenashi</strong> y <strong>Kaizen</strong>   , que se traducen en &#34;servicio al cliente&#34; y &#34;mejora continua&#34;. 
 
          
         </p>
