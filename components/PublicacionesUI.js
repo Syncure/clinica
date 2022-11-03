@@ -16,6 +16,7 @@ const PublicacionesUI = ({data}) => {
     // }
 
     return (
+      // un comentario
         <div className="bg-gray-100 bg-opacity-30 m-6 border-2 border-blue-400 rounded-md ">
             <div className="flex md:flex-row flex-col m-2">
                 <div className="flex-initial inline-flex max-h-52 max-w-sm">
