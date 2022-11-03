@@ -363,8 +363,8 @@ const Header = () => {
           </button>
         </div>
 
-        <div className="header__center">
-          <div className="bg-blueCustom w-2"> </div>
+        <div className="header__center bg-greenCustom">
+          <div className="bg-blueCustom w-2"></div>
           <div className="header__center--left"></div>
           <div className="header__center--right"></div>
           <div className="bg-greenCustom w-2"></div>

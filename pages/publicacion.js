@@ -8,8 +8,8 @@ import clinica from "../images/UI/clinica-dental.jpg";
 const Publicacion = () => {
   return (
     <Layout>
-      <PublicacionesUI/>
-      <div className="flex w-full justify-around my-12 p-12 items-center shadow-md rounded-md">
+      <PublicacionesUI />
+      <div className="flex w-full justify-around my-12 p-12 items-center  shadow-md rounded-md">
         <div className="border-2 p-6">
           <p className="text-2xl font-bold text-gray-700">Facebook</p>
           <iframe

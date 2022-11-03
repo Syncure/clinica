@@ -67,6 +67,9 @@ main {
 	  background: #0f5d8c !important;
 }
 
+.carousel.carousel-slider .control-arrow {
+	  background: #9ac1da !important;
+}
 
 /* .controles {
   position: absolute;

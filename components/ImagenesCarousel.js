@@ -1,15 +1,22 @@
 import React from "react";
-import { Carousel } from "antd";
+// import { Carousel } from "antd";
+import { Carousel } from "react-responsive-carousel";
 import Image from "next/image";
-import primero from '../public/panel-uno.jpeg';
+import primero from "../public/panel-uno.jpeg";
 import segundo from "../public/panel-dos.jpeg";
 import tercero from "../public/panel-tres.jpeg";
 
-
-
 const ImagenesCarousel = () => {
   return (
-    <Carousel autoplay effect="fade" dotPosition="left">
+    <Carousel
+      interval={3000}
+      autoPlay={true}
+      showThumbs={false}
+      infiniteLoop={true}
+      animationHandler="fade"
+      swipeAnimationHandler={true}
+      swipeable={true}
+    >
       <div>
         <div className="relative flex w-full h-48 sm:h-96">
           <Image
@@ -20,7 +27,7 @@ const ImagenesCarousel = () => {
             alt="Odontotrends"
             quality="100%"
           />
-        <div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-20 -bottom-52 top-0 bg-opacity-0">
+          <div className="absolute text-white my-auto text-sm sm:text-md md:text-xl lg:text-3xl right-0 left-20 -bottom-52 top-0 bg-opacity-0">
             <div className="h-full flex justify-center w-7/12">
               <div className=" flex flex-col mt-52 mr-96 w-auto">
                 <div className="bg-blueCustom px-2 mb-1 bg-opacity-70 rounded">
