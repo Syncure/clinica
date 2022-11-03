@@ -5,9 +5,11 @@ import ReactPlayer from "react-player";
 
 const PublicacionesUI = () => {
   const [isPlaying, setIsPlaying] = useState(true);
+  const [ready, setReady] = useState(false);
   const [isMuted, setMuted] = useState(true);
   const [position, setPosition] = useState(0);
   const handleAfterChange = (current) => {
+    setMuted(!isMuted);
     setPosition(current);
   };
   const clickDetected = () => {
@@ -35,12 +37,18 @@ const PublicacionesUI = () => {
             url="https://res.cloudinary.com/drdejidls/video/upload/v1667411156/Videos/se%C3%B1ales_mh0fvk.mp4"
             width="100%"
             controls={false}
+            volume={0.3}
             loop={true}
-            onBufferEnd={() => setIsPlaying(true)}
+            pip={true}
+            onReady={() => setReady(true)}
             height="100%"
             muted={isMuted}
-            playing={isPlaying && position === 0}
-          />
+            playing={isPlaying && ready && position === 0}
+        
+          >
+          
+
+          </ReactPlayer>
         </div>
         <div>
           <ReactPlayer
@@ -51,7 +59,7 @@ const PublicacionesUI = () => {
             height="100%"
             muted={isMuted}
             controls={false}
-            playing={isPlaying && position === 1}
+            playing={isPlaying && ready && position === 1}
           />
         </div>
         <div>
@@ -62,7 +70,7 @@ const PublicacionesUI = () => {
             height="100%"
             muted={isMuted}
             controls={false}
-            playing={isPlaying && position === 2}
+            playing={isPlaying && ready && position === 2}
           />
         </div>
         <div>
@@ -73,7 +81,7 @@ const PublicacionesUI = () => {
             height="100%"
             muted={isMuted}
             controls={false}
-            playing={isPlaying && position === 3}
+            playing={isPlaying && ready && position === 3}
           />
         </div>
         <div>
@@ -84,7 +92,7 @@ const PublicacionesUI = () => {
             height="100%"
             muted={isMuted}
             controls={false}
-            playing={isPlaying && position === 4}
+            playing={isPlaying && ready && position === 4}
           />
         </div>
       </Carousel>
