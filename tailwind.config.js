@@ -10,7 +10,7 @@ module.exports = {
       colors: {
         blueCustom: {
           light: '#00a3f4',
-          DEFAULT: '#006A9F',
+          DEFAULT: '#0f5d8c',
           dark: '#00314a'
         },
         greenCustom: {
@@ -37,7 +37,7 @@ module.exports = {
         'full': '100%',
        },
       fontFamily: {
-        body: ['Helvetica']
+        body: ['Lato'],
       }
     },
   },

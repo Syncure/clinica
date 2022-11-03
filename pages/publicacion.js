@@ -1,5 +1,6 @@
 import React from "react";
 import Layout from "../components/Layout";
+import PublicacionesUI from "../components/PublicacionesUI";
 import Contenedor from "../components/ui/Contenedor";
 import ImagenPanel from "../components/ui/ImagenPanel";
 import clinica from "../images/UI/clinica-dental.jpg";
@@ -7,7 +8,7 @@ import clinica from "../images/UI/clinica-dental.jpg";
 const Publicacion = () => {
   return (
     <Layout>
-      <ImagenPanel image={clinica} alt="Odontotrends" />
+      <PublicacionesUI/>
       <div className="flex w-full justify-around my-12 p-12 items-center shadow-md rounded-md">
         <div className="border-2 p-6">
           <p className="text-2xl font-bold text-gray-700">Facebook</p>

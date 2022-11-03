@@ -11,7 +11,7 @@ const LayoutProducts = ({children}) => {
     }
 
     return (
-        <div>
+        <div className='font-body'>
             <Head>
                 <title>ODONTOTRENDS | Clínica Dental</title>
                 <meta title="ODONTOTRENDS | Clínica Dental" />

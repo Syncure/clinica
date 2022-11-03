@@ -1,6 +1,6 @@
 import React from "react";
 import Layout from "../components/Layout";
-import SlideImage from "../components/SlideImage";
+import { Carousel } from "antd";
 import Contenedor from "../components/ui/Contenedor";
 import ImagenPanel from "../components/ui/ImagenPanel";
 import Parrafo from "../components/ui/Parrafo";
@@ -30,16 +30,15 @@ const Impresiones = () => {
       <Contenedor>
         <Titulo titulo="Impresiones" />
 
-        <Subtitulo2 text="Obtenga una primera impresión del ambiente del Dental Center Essen" />
+        <Subtitulo2 text="Obtenga una primera impresión del ambiente del Clínica Dental Odontotrends" />
 
         <Parrafo parrafo="Ya sea en la recepción o en las salas de tratamiento: Clínica Dental Odontotrends no solo es lo último en odontología. La modernidad y el confort no son en modo alguno excluyentes, sino que se funden en un ambiente en el que nuestros pacientes pueden sentirse cómodos en un ambiente agradable y relajado." />
 
         <div className="min-w-full overflow-hidden mb-12">
-          <SlideImage
-            controles={true}
-            autoplay={true}
-            velocidad="800"
-            intervalo="5000"
+          <Carousel
+            autoplay
+            effect="fade"
+            dotPosition="left"
           >
             <div className="relative min-w-full overflow-hidden transition duration-75 ease-in z-10 pointer-events-auto ">
               <div className="inline-flex h-full">
@@ -81,7 +80,7 @@ const Impresiones = () => {
                 <Image className="object-cover" src={imagen0} width={1050} height={500} alt="Odontotrends" />
               </div>
             </div>
-          </SlideImage>
+          </Carousel>
         </div>
       </Contenedor>
     </Layout>

@@ -19,7 +19,7 @@ import HoraContext from "../context/hora/HoraContext";
 import * as Yup from "yup";
 import { useFormik } from "formik";
 
-import logo from "../public/logo3.svg";
+import logo from "../public/logo.svg";
 import Search from "./Search";
 import Link from "next/link";
 import SelectCategoria from "./Select/SelectCategoria";
@@ -325,7 +325,7 @@ const Header = () => {
         </Form>
       </Modal>
       <div
-        className="header flex items-center h-32 bg-greenCustom"
+        className="header flex items-center h-32 text-xl"
         role="navigation"
         ref={stageCanvasRef}
       >
@@ -336,8 +336,7 @@ const Header = () => {
                 <Image
                   src={logo}
                   alt="Odontotrends"
-                  width="200"
-                  height="200"
+                  width="500"
                   className="object-contain"
                 />
               </a>
@@ -365,8 +364,10 @@ const Header = () => {
         </div>
 
         <div className="header__center">
+          <div className="bg-blueCustom w-2"> </div>
           <div className="header__center--left"></div>
           <div className="header__center--right"></div>
+          <div className="bg-greenCustom w-2"></div>
         </div>
 
         <div className="header__right">
@@ -376,7 +377,7 @@ const Header = () => {
           <Link href="/publicacion">
             <a
               href=""
-              className="px-2 py-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
+              className="px-2 py-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
             >
               Publicaciones
             </a>
@@ -384,7 +385,7 @@ const Header = () => {
           <Link href="/contacto">
             <a
               href=""
-              className="px-2 py-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
+              className="px-2 py-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
             >
               Contacto
             </a>
@@ -392,7 +393,7 @@ const Header = () => {
           <button
             type="button"
             onClick={showModal}
-            className="text-white py-2 hover:border-current text-lg transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
+            className="text-white py-2 hover:border-current transition ease-in-out duration-700 border-t-2 border-transparent hover:text-white"
           >
             Agende su cita
           </button>
@@ -408,7 +409,7 @@ const Header = () => {
             <Link href="/publicaciones">
               <a
                 href=""
-                className="items mr-2 px-2 py-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+                className="items mr-2 px-2 py-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
               >
                 Publicaciones
               </a>
@@ -416,7 +417,7 @@ const Header = () => {
             <Link href="/contacto">
               <a
                 href=""
-                className="items mr-2 p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+                className="items mr-2 p-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
               >
                 Contacto
               </a>
@@ -424,7 +425,7 @@ const Header = () => {
             <button
               type="button"
               onClick={showModal}
-              className="items mr-2 p-2 outline-none text-lg font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
+              className="items mr-2 p-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
             >
               Agende su cita
             </button>

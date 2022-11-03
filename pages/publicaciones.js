@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import Layout from "../components/Layout";
-import SlideImage from "../components/SlideImage";
 import Contenedor from "../components/ui/Contenedor";
 import ImagenPanel from "../components/ui/ImagenPanel";
 import Parrafo from "../components/ui/Parrafo";

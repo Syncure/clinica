@@ -1,10 +1,11 @@
 .header__left {
     display: inline-flex;
     background-color: #0f5d8c;
+    border: 3px solid #0f5d8c;
     /* margin-right: 2rem; */
     justify-content: center;
     align-items: center;
-    width: 30%;
+    width: 25%;
     height: 100%;
     z-index: 0;
     /* clip-path: polygon(0 0, 100% 0, 93% 100%, 0% 100%); */
@@ -13,39 +14,39 @@
 .header__right {
     display: flex;
     z-index: 99;
-    margin-left: 1rem;
     flex-wrap: wrap;
     align-content: center;
     justify-content: space-evenly;
     align-items: baseline;
-    width: 75%;
+    width: 80%;
     height: 100%;
+    border: 3px solid #169d9e;
     background-color: #169d9e;
-    border: none;
-    outline: none;
     /* clip-path: polygon(3% 0, 100% 0%, 100% 100%, 0% 100%);     */
 }
 .header__center {
-    width: 10%;
+    width: 3rem;
     height: 100%;
-    background-color: #169d9e;
+    background-color: #fff;
     display: flex;
     flex-direction: row;
     /* clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%); */
 }
 .header__center--left {
     background-color: #0f5d8c;
+    clip-path: polygon(0 0, 100% 0, 0 100%, 0% 100%);
     width: 50%;
     height: 100%;
-    clip-path: polygon(0 0, 100% 0%, 75% 100%, 0% 100%);
+    margin-right: auto;
     margin-left: 0%;
 }
 
 .header__center--right {
     background-color: #169d9e;
     width: 50%;
+    margin-left: auto;
     height: 100%;
-    clip-path: polygon(25% 0, 100% 0%, 100% 100%, 0% 100%);
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 0 100%);
     outline: none;
     border: none;
     margin-right: 0%;
@@ -81,7 +82,7 @@
     border: none;
 }
 
-@media (max-width: 1260px) {
+@media (max-width: 1285.60px) {
     .header__center {
         left: 0;
         right: 43.86%;   
