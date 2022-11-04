@@ -1,8 +1,8 @@
 module.exports = {
   reactStrictMode: true,
   env: {
-    SERVER : 'http://localhost:4000/graphql',
-    MAILER : 'http://localhost:4000/',
+      SERVER : 'https://mysterious-ridge-39573.herokuapp.com/graphql',
+      MAILER : 'https://mysterious-ridge-39573.herokuapp.com/',
     MAPBOX : 'pk.eyJ1Ijoic3luY3VyZSIsImEiOiJja3Q1Nm5ieG4wNWw3Mm5wY2NvbDZlcmZ1In0.DVBm7nkxoLg4nC2rviMlbw',
   },
   images: {
