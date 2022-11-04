@@ -406,7 +406,7 @@ const Header = () => {
             <Pacientes__mobile />
             <Doctores__mobile />
             <Nosotros__mobile />
-            <Link href="/publicaciones">
+            <Link href="/publicacion">
               <a
                 href=""
                 className="items mr-2 px-2 py-2 outline-none font-medium text-white hover:border-current  transition ease-in-out duration-700 border-t-2 border-transparent"
