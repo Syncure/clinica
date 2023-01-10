@@ -9,20 +9,20 @@ export default [
         pid: 'referente',
         label: 'Referente',
         imagenPanel: '/UI/referente.jpg',
-        imagen: referente
+        Odontotrends: referente
       },
       {
         id: 2,
         pid: 'cooperacion-implantologia',
         label: 'Cooperación en implantología',
         imagenPanel: '/UI/cooperacion-implantologia.jpg',
-        imagen: cooperacion
+        Odontotrends: cooperacion
       },
       {
         id:3, 
         pid: 'obs-spvs-for-cont',
         label: 'Observaciones, supervisión y formación continua',
         imagenPanel: '/UI/observaciones-supervision.jpg',
-        imagen: observaciones
+        Odontotrends: observaciones
       }
   ];

@@ -34,14 +34,14 @@ const Services = () => {
         } else {
             setError(true)
         } 
-        
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     if (Object.keys(resultados).length === 0 && !error) return "Cargando...";
     
     const {
         id,
-        imagen,
+        Odontotrends,
         nombre,
         experiencia,
         formacion,
@@ -50,7 +50,8 @@ const Services = () => {
     return(
         <Layout>
             <ImagenPanel
-                image={imagen}
+                image={Odontotrends}
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

@@ -15,6 +15,7 @@ const Cooperacion = () => {
         <Layout>
             <ImagenPanel
                 image={cooperacion}
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 
@@ -26,7 +27,7 @@ const Cooperacion = () => {
                 />
 
                 <ParrafoPrincipal 
-                    parrafoPrincipal="Hoy en día, la cooperación y la especialización interdisciplinar son cada vez más importantes. Solo a través de la especialización el paciente puede recibir el más alto nivel de calidad y así ganar confianza y satisfacción en un tratamiento. Es por eso que el Dental Center Essen ofrece dos formas con las que usted, como dentista, podrá brindar la mejor atención posible a sus pacientes en el futuro: Cooperación con el Dental Center Essen y participación en el Study Club Implantology Rhein-Ruhr, en que puede aprender de los colegas del Centro Dental en instrucción teórica y práctica y así estar en condiciones de poder operar a sus propios pacientes con nosotros o ayudar con ellos."
+                    parrafoPrincipal="Hoy en día, la cooperación y la especialización interdisciplinar son cada vez más importantes. Solo a través de la especialización el paciente puede recibir el más alto nivel de calidad y así ganar confianza y satisfacción en un tratamiento. Es por eso que la Clínica Dental Odontotrends ofrece dos formas con las que usted, como dentista, podrá brindar la mejor atención posible a sus pacientes en el futuro: Cooperación con la Clínica Dental Odontotrends y participación en el Study Club Implantology Rhein-Ruhr, en que puede aprender de los colegas del Centro Dental en instrucción teórica y práctica y así estar en condiciones de poder operar a sus propios pacientes con nosotros o ayudar con ellos."
                 />
 
                 <Subtitulo 
@@ -58,7 +59,7 @@ const Cooperacion = () => {
                 />
 
                 <Parrafo 
-                    parrafo={`Hoy en día, ningún dentista puede ignorar el éxito de la implantología. Algunos derivan a los pacientes afectados a un dentista especialista, otros quieren aprender a usar los implantes ellos mismos. "Queremos presentar a los recién llegados a la implantología en nuestro club de estudios", dice el Dr. Stefan Günther, dentista especialista en cirugía oral e implantología, socio del Dental Center Essen y responsable de esta iniciativa. El equipo también incluye al co-socio Dr. Philip Abramowski, Máster en Implantología, cuyo enfoque principal es la prótesis además de la implantología. "No se trata solo de que el cirujano implante los implantes a la perfección, sino también de integrar una dentadura estéticamente perfecta en los implantes", dice el Dr. Abramowski. Trabajamos en estrecha colaboración con las empresas de implantes en los cursos de formación y cursos de formación avanzada.`}
+                    parrafo={`Hoy en día, ningún dentista puede ignorar el éxito de la implantología. Algunos derivan a los pacientes afectados a un dentista especialista, otros quieren aprender a usar los implantes ellos mismos. "Queremos presentar a los recién llegados a la implantología en nuestro club de estudios", dice el Dr. Stefan Günther, dentista especialista en cirugía oral e implantología, socio de la Clínica Dental Odontotrends y responsable de esta iniciativa. El equipo también incluye al co-socio Dr. Philip Abramowski, Máster en Implantología, cuyo enfoque principal es la prótesis además de la implantología. "No se trata solo de que el cirujano implante los implantes a la perfección, sino también de integrar una dentadura estéticamente perfecta en los implantes", dice el Dr. Abramowski. Trabajamos en estrecha colaboración con las empresas de implantes en los cursos de formación y cursos de formación avanzada.`}
                 />
 
                 <Parrafo 
@@ -70,7 +71,7 @@ const Cooperacion = () => {
                 />
                 <div className="inline max-w-xs">
                     <p>
-                        Dental Center Essen
+                    Clínica Dental Odontotrends
                     </p>
 
                     <p>
@@ -80,7 +81,7 @@ const Cooperacion = () => {
                         Herwarthstraße 102 / corner Moltkestraße    
                     </p>
                     <p>
-                        45138 Essen   
+                        45138 Odontotrends   
                     </p>
 
                     <p>

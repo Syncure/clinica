@@ -1,82 +1,78 @@
-import React from 'react'
-import Layout from '../components/Layout';
-import Contenedor from '../components/ui/Contenedor';
-import ImagenPanel from '../components/ui/ImagenPanel';
-import ItemList from '../components/ui/ItemList';
-import Parrafo from '../components/ui/Parrafo';
-import ParrafoPrincipal from '../components/ui/ParrafoPrincipal';
-import Subtitulo from '../components/ui/Subtitulo';
-import Titulo from '../components/ui/Titulo';
-import implantologia from '../images/UI/implantologia.jpg';
+import React from "react";
+import Layout from "../components/Layout";
+import Contenedor from "../components/ui/Contenedor";
+import ImagenPanel from "../components/ui/ImagenPanel";
+import ItemList from "../components/ui/ItemList";
+import Parrafo from "../components/ui/Parrafo";
+import ParrafoPrincipal from "../components/ui/ParrafoPrincipal";
+import Subtitulo from "../components/ui/Subtitulo";
+import Titulo from "../components/ui/Titulo";
+import implantologia from "../images/UI/implantologia.jpg";
 
 const Implantologia = () => {
-    return (
-        <Layout>
-            <ImagenPanel 
-                image={implantologia}
-            />
+  return (
+    <Layout>
+      <ImagenPanel image={implantologia} alt="Odontotrends" />
 
-           
-            <Contenedor>
-                
-                <Titulo 
-                    titulo="Mejor calidad de vida con implantes dentales profesionales"
-                />
+      <Contenedor>
+        <Titulo titulo="¿En que consiste?" />
 
-                <ParrafoPrincipal 
-                    parrafoPrincipal="En lugar de restringirse demasiado a usted mismo y a su propia calidad de vida con las prótesis convencionales, a menudo debería considerar un implante como la mejor solución, incluso para una mandíbula desdentada que ya no ofrece una sujeción confiable para la prótesis."
-                />
+        <ParrafoPrincipal parrafoPrincipal="Su función principal es reemplazar uno o más piezas dentales perdidas otorgando fiabilidad y fijación." />
 
-                <Parrafo 
-                    parrafo="Lo que muchos tampoco saben: no hay límite de edad para los implantes dentales una vez que se completa el crecimiento óseo (alrededor de los 18 años)."
-                />
+        <Titulo titulo="Mejor calidad de vida con implantes dentales profesionales" />
 
-                <Subtitulo
-                    subTitulo="La seriedad del implantólogo es importante para el éxito de los implantes dentales."
-                />
+        <ParrafoPrincipal parrafoPrincipal="En lugar de restringirse demasiado a usted mismo y a su propia calidad de vida con las prótesis convencionales, a menudo debería considerar un implante como la mejor solución, incluso para una mandíbula desdentada que ya no ofrece una sujeción confiable para la prótesis." />
 
-                <Parrafo
-                    parrafo="Pero el mercado de los implantes es confuso para la gente común. ¿En quién puede confiar realmente como paciente? En Essen Dental Center te damos respuestas muy sencillas. Con más de 2.000 implantes que utilizamos cada año, el implantólogo de renombre tiene las siguientes características en nuestra opinión:"
-                />
+        <ParrafoPrincipal parrafo="Lo que muchos tampoco saben: no hay límite de edad para los implantes dentales una vez que se completa el crecimiento óseo (alrededor de los 18 años)." />
 
-                <ItemList
-                    item="Sólida formación dental, implantológica y quirúrgica"
-                />
+        
+        <p className="text-blue-600 font-semibold text-2xl">
+            La seriedad del implantólogo es importante para el éxito de los implantes dentales.
+        </p>
 
-                <ItemList
-                    item="Muchos años de experiencia en implantología"
-                />
+        <p className="mt-3 text-xl">
+          Pero el mercado de los implantes es confuso para la gente común. ¿En
+          quién puede confiar realmente como paciente? En Odontotrends te damos
+          respuestas muy sencillas. Con más de 2.000 implantes que utilizamos
+          cada año, el implantólogo de renombre tiene las siguientes
+          características en nuestra opinión:
+        </p>
 
-                <ItemList 
-                    item="Participación regular en cursos de formación"
-                />
+        <ItemList item="Sólida formación dental, implantológica y quirúrgica" />
 
-                <ItemList
-                    item="Aconsejar a los pacientes sobre el tema de la “profilaxis”, es decir, la protección contra las enfermedades dentales, es muy importante, porque incluso el mejor implante no es superior a un diente natural y sano."
-                />
+        <ItemList item="Muchos años de experiencia en implantología" />
 
-                <ItemList 
-                    item="Los hallazgos generales de la cavidad bucal del paciente están en primer plano, y no los espacios en sus filas de dientes."
-                />
+        <ItemList item="Participación regular en cursos de formación" />
 
-                <Parrafo 
-                    parrafo="Reclamamos estas propiedades para nosotros."
-                />
+        <ItemList item="Aconsejar a los pacientes sobre el tema de la “profilaxis”, es decir, la protección contra las enfermedades dentales, es muy importante, porque incluso el mejor implante no es superior a un diente natural y sano." />
 
-                <Subtitulo
-                    subTitulo="Los implantes dentales acaban con la inflamación y los puntos de presión incómodos"
-                />
+        <ItemList item="Los hallazgos generales de la cavidad bucal del paciente están en primer plano, y no los espacios en sus filas de dientes." />
+        <p className="mt-3 text-xl">
+          Reclamamos estas propiedades para nosotros.
+        </p>
+        <p className="text-blue-600 font-semibold text-2xl">
+          Los implantes dentales acaban con la inflamación y los puntos de
+          presión incómodos
+        </p>
+        <p className="mt-3 text-xl">
+          Finalmente pudiendo masticar todo de nuevo, no más deslizamientos y no
+          más puntos de presión o incluso inflamación: con los implantes se
+          obtiene una dentadura postiza fija con raíces artificiales de titanio
+          biológicamente compatible. No importa si solo desea restaurar un solo
+          diente o tal vez incluso un conjunto completo de dientes.
+        </p>
+        <p className="mt-3 text-xl">
+          Los implantes se pueden usar incluso si ha sufrido pérdida de dientes
+          durante años o si la sustancia ósea ha disminuido. En este caso, ayuda
+          el material de construcción óseo compatible con el cuerpo, que se
+          rellena en la mandíbula. Después de todo, al igual que un diente, un
+          implante necesita una raíz fuerte. Un buen efecto secundario del
+          implante: se detiene la contracción de la mandíbula y la rotura de las
+          encías.
+        </p>
+      </Contenedor>
+    </Layout>
+  );
+};
 
-                <Parrafo 
-                    parrafo="Finalmente pudiendo masticar todo de nuevo, no más deslizamientos y no más puntos de presión o incluso inflamación: con los implantes se obtiene una dentadura postiza fija con raíces artificiales de titanio biológicamente compatible. No importa si solo desea restaurar un solo diente o tal vez incluso un conjunto completo de dientes."
-                />
-
-                <Parrafo 
-                    parrafo="Los implantes se pueden usar incluso si ha sufrido pérdida de dientes durante años o si la sustancia ósea ha disminuido. En este caso, ayuda el material de construcción óseo compatible con el cuerpo, que se rellena en la mandíbula. Después de todo, al igual que un diente, un implante necesita una raíz fuerte. Un buen efecto secundario del implante: se detiene la contracción de la mandíbula y la rotura de las encías."
-                />
-            </Contenedor>
-        </Layout>
-    )
-}
-
-export default Implantologia
+export default Implantologia;

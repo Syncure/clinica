@@ -1,22 +1,15 @@
-import profile1 from "../images/picProfiles/1.jpg";
-import profile2 from "../images/picProfiles/2.jpg";
-import profile3 from "../images/picProfiles/3.jpg";
-import profile4 from "../images/picProfiles/4.jpg";
-import profile5 from "../images/picProfiles/5.jpg";
-import profile6 from "../images/picProfiles/6.jpg";
-import profile7 from "../images/picProfiles/7.jpg";
-import profile8 from "../images/picProfiles/8.jpg";
-import profile9 from "../images/picProfiles/9.jpg";
-import profile10 from "../images/picProfiles/10.jpg";
-import profile11 from "../images/picProfiles/11.jpg";
+import profile1 from "../images/picProfiles/1.jpeg";
+import profile2 from "../images/picProfiles/2.jpeg";
+import profile3 from "../images/picProfiles/3.jpeg";
+import profile4 from "../images/picProfiles/4.jpeg";
 
 export default [
   {
     id: 1,
-    pid: "gerard-planas",
-    nombre: "Dr. Gerard Planas",
-    imagen: profile1,
-    cargo: "Accionista",
+    pid: "vanessa-carril",
+    nombre: "Dr. Vanessa Carril Montalvo",
+    Odontotrends: profile1,
+    cargo: "Ortodoncista",
     formacion: [
       {
         id:1,
@@ -59,10 +52,10 @@ export default [
   },
   {
     id: 2,
-    pid: "cristian-abreu",
-    nombre: "Dr. Cristian Abreu",
-    imagen: profile2,
-    cargo: "Endodoncista",
+    pid: "hans-carpio",
+    nombre: "Dr. Hans Erick Carpio Fernández",
+    Odontotrends: profile2,
+    cargo: "Cirujano Dentista - Endodoncia ",
     formacion: [
       {
         id:1,
@@ -120,10 +113,10 @@ export default [
   },
   {
     id: 3,
-    pid: "carolin-gerckens",
-    nombre: "Dr. Carolin Gerckens  M.Sc.",
-    imagen: profile3,
-    cargo: "Pareja",
+    pid: "joan-galvez",
+    nombre: "Dr. Joan Maria Galvez Ugaz",
+    Odontotrends: profile3,
+    cargo: "Especialista",
     formacion: [
       {
         id:1,
@@ -151,10 +144,10 @@ export default [
   },
   {
     id: 4,
-    pid: "ramon-navas",
-    nombre: "Ramon Navas",
-    imagen: profile4,
-    cargo: "Fundador",
+    pid: "javier-quispe",
+    nombre: "Dr. Javier Jesus Quispe Garnica",
+    Odontotrends: profile4,
+    cargo: "Cirugía Oral ",
     formacion: [
       {
         id:1,
@@ -179,222 +172,6 @@ export default [
         text: "text2",
       },
     ],
-  },
-  {
-    id: 5,
-    pid: "maria-luisa-parrilla",
-    nombre: "Maria Luisa Parrilla",
-    imagen: profile5,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 6,
-    pid: "cristobal-villaverde",
-    nombre: "Cristobal Villaverde",
-    imagen: profile6,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 7,
-    pid: "khalid-contreras",
-    nombre: "Khalid Contreras",
-    imagen: profile7,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 8,
-    pid: "gabriela-marcoa",
-    nombre: "Gabriela Marco",
-    imagen: profile8,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 9,
-    pid: "leonor-zabala",
-    nombre: "Leonor Zabala",
-    imagen: profile9,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 10,
-    pid: "tomasa-sandoval",
-    nombre: "Tomasa Sandoval",
-    imagen: profile10,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-  {
-    id: 11,
-    pid: "nieves-lucena",
-    nombre: "Nieves Lucena",
-    imagen: profile11,
-    cargo: "Accionista",
-    formacion: [
-      {
-        id:1,
-        instituto: 'Universidad Nacional de San Marcos',
-        texto: 'texto'
-      }
-    ],
-    experiencia: [
-      {
-        id: 1,
-        rango: "2019-2020",
-        text: "texto",
-      },
-      {
-        id: 2,
-        rango: "2018-2019",
-        text: "text2",
-      },
-      {
-        id: 3,
-        rango: "2018-2019",
-        text: "text2",
-      },
-    ],
-  },
-];
+  }
+]
+

@@ -15,12 +15,13 @@ const Deportiva = () => {
         <Layout>
             <ImagenPanel 
                 image={odontologia}
+                alt="Odontotrends"
             />
             
             <div className="w-full bg-blue-600 bg-opacity-75 ">
                 <div className="flex justify-center">
                     <p className="uppercase my-12 text-3xl text-blue-800 text-opacity-80 border-blue-800 border-opacity-80 border-t-4 border-b-4">
-                        POR QUE ODONTOLOGÍA DEPORTIVA
+                        ¿POR QUE ODONTOLOGÍA DEPORTIVA?
                     </p>
                 </div>
                 <div className="grid sm:grid-cols-2 grid-cols-1 text-white text-center">

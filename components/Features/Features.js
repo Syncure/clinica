@@ -1,5 +1,5 @@
 import React from 'react'
-import FeaturesData from './FeatureData'
+import FeaturesData from '../../db/FeatureData';
 import FeaturesItems from './FeaturesItems';
 
 const Features = () => {

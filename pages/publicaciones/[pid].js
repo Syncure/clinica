@@ -29,14 +29,14 @@ const DetallesPublicacion = () => {
         } else {
             setError(true)
         } 
-        
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     if (Object.keys(resultados).length === 0 && !error) return "Cargando...";
     
     const {
         titulo,
-        imagen,
+        Odontotrends,
         parrafo1,
         parrafo2,
         parrafo3
@@ -45,7 +45,8 @@ const DetallesPublicacion = () => {
     return (
         <Layout>
             <ImagenPanel
-                image={imagen}
+                image={Odontotrends}
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

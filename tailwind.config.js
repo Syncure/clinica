@@ -3,15 +3,19 @@ module.exports = {
   darkMode: false, // or 'media' or 'class'
   theme: {
     extend: {
+      transitionProperty: {
+        'right': 'right',
+        'left': 'left'
+      },
       colors: {
         blueCustom: {
           light: '#00a3f4',
-          DEFAULT: '#006A9F',
+          DEFAULT: '#0f5d8c',
           dark: '#00314a'
         },
         greenCustom: {
           light: '#00f6eb',
-          DEFAULT: '#00A19A',
+          DEFAULT: '#169d9e',
           dark: '#004c49',
         },
         grayCustom: {
@@ -32,16 +36,8 @@ module.exports = {
         '110': '35rem',
         'full': '100%',
        },
-      backgroundImage: theme => ({
-        'search': "url('/search.svg')",
-        'primer-fondo': "url('/primero.jpg')",
-        'segundo-fondo': "url('/segundo.jpg')",
-        'tercer-fondo': "url('/tercero.jpg')",
-        'cuarto-fondo': "url('/cuarto.jpg')",
-        'logo': "url('/logo.svg')",
-      }),
       fontFamily: {
-        body: ['Helvetica']
+        body: ['Lato'],
       }
     },
   },

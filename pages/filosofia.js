@@ -14,6 +14,7 @@ const Filosofia = () => {
         <Layout>
             <ImagenPanel 
                 image={filosofia}
+                alt="Odontotrends"
             />
             <Contenedor>
                 <Titulo 

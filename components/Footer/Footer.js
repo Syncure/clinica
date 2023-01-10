@@ -13,10 +13,6 @@ const Footer = () => {
     const pacienteData = itemsPacientes;
     const nosotrosData = itemNosotros;
 
-    // console.log(odontData);
-    // console.log(pacienteData);
-    // console.log(pacienteData);
-
     return (
         <>
             <div className="flex flex-wrap justify-center text-center font-body bg-gray-200 bg-opacity-30">
@@ -62,7 +58,6 @@ const Footer = () => {
             <div className="flex items-center justify-center font-body text-gray-500 bg-gray-200">
                 &#9400;
                 <p className=" ml-2 text-sm ">
-                    
                     2021 Todos los derechos reservados
                 </p>
                 

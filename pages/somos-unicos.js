@@ -17,6 +17,7 @@ const Somos = () => {
         <Layout>
                 <ImagenPanel 
                     image={nosotros}
+                    alt="Odontotrends"
                 />
                 <Contenedor>
                     <Titulo 
